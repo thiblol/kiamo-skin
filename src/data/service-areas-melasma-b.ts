@@ -29,7 +29,7 @@ export const serviceAreaContentMelasmaB: Record<string, ServiceAreaContent> = {
     area: 'la-mesa',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Melasma Treatment in La Mesa | KIAMO Skin',
+    title: 'Melasma Treatment in La Mesa | From $199 | KIAMO Skin',
     description:
       'Melasma treatment in La Mesa — gentle LIRA peels from $199, paced four to six weeks apart. Eleven miles, 20 minutes on I-8. Request an appointment.',
     h1: 'Melasma Treatment in La Mesa — Heat as Much as Sun',
@@ -117,7 +117,7 @@ export const serviceAreaContentMelasmaB: Record<string, ServiceAreaContent> = {
     area: 'north-park',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Melasma Treatment in North Park | KIAMO Skin',
+    title: 'Melasma Treatment in North Park | From $199 | KIAMO Skin',
     description:
       'Melasma treatment in North Park — gentle LIRA peels from $199, four to six weeks apart. 3.5 miles, 10 minutes, surface streets only. Request a visit.',
     h1: 'Melasma Treatment in North Park — A Series That Gets Finished',
@@ -205,7 +205,7 @@ export const serviceAreaContentMelasmaB: Record<string, ServiceAreaContent> = {
     area: 'pacific-beach',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Melasma Treatment in Pacific Beach | KIAMO Skin',
+    title: 'Melasma Treatment in Pacific Beach | From $199 | KIAMO Skin',
     description:
       'Melasma treatment in Pacific Beach — gentle LIRA peels from $199 for year-round UV and salt exposure. 7 miles, 15 minutes. Request an appointment.',
     h1: 'Melasma Treatment in Pacific Beach — Damage Without a Visible Burn',
@@ -293,7 +293,7 @@ export const serviceAreaContentMelasmaB: Record<string, ServiceAreaContent> = {
     area: 'point-loma',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Melasma Treatment in Point Loma | KIAMO Skin',
+    title: 'Melasma Treatment in Point Loma | From $199 | KIAMO Skin',
     description:
       'Melasma treatment in Point Loma — barrier first, then gentle LIRA peels from $199. 12 miles, 12 minutes on Rosecrans. Request an appointment.',
     h1: 'Melasma Treatment in Point Loma — Rebuild Before You Correct',

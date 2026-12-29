@@ -35,12 +35,12 @@ export const facialCostArticle: Article = {
   headline: 'How much does a facial cost in San Diego in 2026?',
   title: 'How Much Does a Facial Cost in San Diego? | KIAMO Skin',
   description:
-    'A facial in San Diego costs $75-$300, median $135. What each published price covers, and the nine studios compared on what a first visit includes.',
+    'A facial in San Diego costs $75-$300, median $135. KIAMO Skin charges $249 for a first visit. Nine studios compared on what each price includes.',
   standfirst:
     'The published San Diego market rate for a facial spans a wide range. The gap between the two ends of it is not quality. It is what the price includes. First-time clients here start at $249.',
   readingTime: '9 min read',
   datePublished: '2026-11-09',
-  dateModified: '2026-11-22',
+  dateModified: '2026-12-29',
   image: consultation,
   imageAlt:
     'Licensed esthetician conducting a skin consultation with a client in the San Diego treatment room',
@@ -64,10 +64,10 @@ export const facialCostArticle: Article = {
     'A facial in San Diego costs between $75 and $300, with a median around $135, and the difference between the two ends is not quality — it is what the price includes. KIAMO Skin charges $249 for a first visit, which covers the consultation, the skin analysis and the treatment, with the modality chosen after your skin is assessed.',
   body: [
     {
-      p: 'That $135 median is worth pausing on, because it is the number most often quoted for a facial in this city and it is accurate — and it describes a different service from the one most studios at that price sell. To see how the nine studios that come up for a facial in San Diego compare on published price, rating and what a first visit includes, they are set side by side in <a href="/facial/best-facial-san-diego/">the San Diego facial spa comparison</a>.',
+      p: 'That $135 median is worth pausing on, because it is the number most often quoted for a facial in this city and it is accurate — and it describes a different service from the one most studios at that price sell. To see how the nine studios that come up for a facial in San Diego compare on published price, rating and what a first visit includes, they are set side by side in <a href="/facial/best-facial-san-diego/">the San Diego facial spa comparison</a>. KIAMO Skin’s own menu, in full, is on <a href="/pricing/">the price list</a>.',
     },
     {
-      h2: 'What the published market rates actually say',
+      h2: 'What do the published market rates actually say?',
     },
     {
       p: 'Two national directories publish San Diego facial rates. No BS Med Spa Reviews put a facial at <span data-fact-source="market-facial-rates" data-fact="price" data-fact-value="$75">$75</span>–<span data-fact-source="market-facial-rates" data-fact="price" data-fact-value="$300">$300</span> per facial, and the same source lists HydraFacial at <span data-fact-source="market-facial-rates" data-fact="price" data-fact-value="$150">$150</span>–<span data-fact-source="market-facial-rates" data-fact="price" data-fact-value="$350">$350</span> per treatment, chemical peels at <span data-fact-source="market-facial-rates" data-fact="price" data-fact-value="$150">$150</span>–<span data-fact-source="market-facial-rates" data-fact="price" data-fact-value="$800">$800</span> per session, and microneedling at <span data-fact-source="market-facial-rates" data-fact="price" data-fact-value="$250">$250</span>–<span data-fact-source="market-facial-rates" data-fact="price" data-fact-value="$700">$700</span> per session. Facial Finders reports <span data-fact-source="market-facial-rates-finder" data-fact="price" data-fact-value="$110">$110</span>–<span data-fact-source="market-facial-rates-finder" data-fact="price" data-fact-value="$225">$225</span> typical for a facial, with a median of <span data-fact-source="market-facial-rates-finder" data-fact="price" data-fact-value="$135">$135</span> in San Diego against a <span data-fact-source="market-facial-rates-finder" data-fact="price" data-fact-value="$120">$120</span> national median across 302 US salons.',
@@ -79,7 +79,7 @@ export const facialCostArticle: Article = {
       p: 'It is also worth saying where those numbers do not come from. Neither directory quotes a studio in San Diego; both are national rate guides. They are useful for orientation and useless as a quote, which is why the table below lists what actual studios publish rather than what a directory has collected.',
     },
     {
-      h2: 'What each price actually buys',
+      h2: 'What does each price actually buy?',
     },
     {
       p: 'This is the part the range hides. Four of the nine studios that come up for a facial in San Diego publish a facial price on their own website; the other five publish none. Here is all nine, and what each one charges.',
@@ -163,7 +163,7 @@ export const facialCostArticle: Article = {
       p: 'The five rows that say "not published" are not a criticism of those studios. It is simply why the comparison below can be checked: every number in it links to the studio that published it, and a figure you can trace is worth more than one you cannot.',
     },
     {
-      h2: 'Why a first visit here is $249',
+      h2: 'Why is a first visit $249?',
     },
     {
       p: 'The honest reason is what the first visit contains. It is a consultation, a skin analysis, and a treatment, and the treatment is not decided before you arrive — it is decided from what the assessment shows. That takes time, and it is why the price sits at the upper end of the published range rather than the middle.',
@@ -175,7 +175,7 @@ export const facialCostArticle: Article = {
       p: 'So the useful question is not which price is better. It is which one you are buying: a protocol, or an assessment followed by a treatment chosen from it. Both cost what they cost. They are not the same appointment.',
     },
     {
-      h2: 'What the modalities cost on their own',
+      h2: 'What does each treatment cost on its own?',
     },
     {
       p: 'Every price below is published on this site, which most studios in this market do not do. A first-time client starts at $249 for consultation and treatment.',
@@ -229,13 +229,13 @@ export const facialCostArticle: Article = {
       p: 'Prices for a corrective course are quoted as a series, because a course is priced as a course. A peel every four weeks and a peel every fortnight are different treatments with different outcomes, and pricing them per-session hides what the series costs. The consultation is where that gets worked out.',
     },
     {
-      h2: 'Memberships',
+      h2: 'Do memberships make treatments cheaper?',
     },
     {
       p: 'Memberships start at $199 a month and include one facial plus discounts on additional treatments. A membership suits a client on a monthly maintenance cadence who wants the cost predictable and the appointment held. It does not suit a client with one specific corrective concern, who is better served by a course.',
     },
     {
-      h2: 'What is not included in a facial price',
+      h2: 'What is not included in a facial price?',
     },
     {
       p: 'Two things, at every studio in this market including this one.',
@@ -247,7 +247,7 @@ export const facialCostArticle: Article = {
       p: 'Second, the consultation. It is included in the $249 first visit here, which is unusual in this market. At most studios the consultation is either billed separately or folded invisibly into a treatment you are not sure you need. Including it means the number you are quoted is the number you pay, and the assessment happens whether or not you go ahead with a treatment.',
     },
     {
-      h2: 'How to choose a facial spa in San Diego',
+      h2: 'How do you choose a facial spa in San Diego?',
     },
     {
       p: 'Price is the last thing to compare, not the first, because the cheapest figure in this market buys the least. These are the checks that narrow a shortlist down — the first three are regulatory and take about two minutes each, and they are the ones that rule a studio out before any of the softer questions matter.',
@@ -299,7 +299,7 @@ export const facialCostArticle: Article = {
       p: 'Two more that separate a corrective studio from a relaxation one, and that no price figure tells you: whether the before-and-after results are published with the number of sessions and the timeframe each one took, and whether the reviews are published in full, named and dated rather than curated one-liners. Both are checkable before you book, and both are on the <a href="/facial/best-facial-san-diego/">nine-studio comparison</a> so you can see which studios do them.',
     },
     {
-      h2: 'Where the market rate comes from',
+      h2: 'Where does the market rate come from?',
     },
     {
       p: 'To compare this studio against the market, here is the short list of San Diego studios with their published prices, their Google ratings and their review counts, with every figure dated and sourced. Two lists, because the answer to "best facial spa in San Diego" and the answer to "best facial spa for dark skin in San Diego" are not the same list:',

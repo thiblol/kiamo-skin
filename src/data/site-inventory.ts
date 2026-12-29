@@ -65,6 +65,12 @@ export interface InventoryEntry {
  */
 const corePages: InventoryEntry[] = [
   {
+    url: '/pricing/',
+    name: 'Facial Prices in San Diego | Full Price List',
+    description:
+      'Every published treatment price at KIAMO Skin, with what each price covers and the treatments priced at consultation.',
+  },
+  {
     url: '/services/',
     name: 'Treatments & Prices in San Diego',
     description:

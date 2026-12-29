@@ -134,8 +134,8 @@ const placeLabel = shell.placeLabel ?? areaPlaceLabel(shell.slug, shell.name);
  *   Diego, CA" would not fit inside the 60-character title cap anyway.
  */
 const title = shell.isStudioCity
-  ? `Corrective Facials in ${placeLabel} | KIAMO Skin`
-  : `Facials in ${placeLabel} | KIAMO Skin`;
+  ? `Corrective Facials in ${placeLabel} | From $199 | KIAMO Skin`
+  : `Facials in ${shell.name} | From $199 | KIAMO Skin`;
 const description = `KIAMO Skin serves ${placeLabel} from Mission Hills. Corrective facials, HydraFacial, peels and scalp therapy. From $199. Request a visit.`;
 ---
 
@@ -273,6 +273,9 @@ const description = `KIAMO Skin serves ${placeLabel} from Mission Hills. Correct
             Every treatment below is performed by Kiki, a California licensed esthetician, in one
             private treatment room. Which one is right depends on the skin tone, the concern, and
             the condition of the barrier — and that is what the first consultation establishes.
+            KIAMO Skin publishes every price, and
+            <a href="/pricing/" class="underline hover:text-rose">the full price list</a> sets out
+            what each one covers.
           </p>
         </Reveal>
 

@@ -42,7 +42,7 @@ export const serviceAreaContentSanDiego: Record<string, ServiceAreaContent> = {
   'facial:san-diego': {
     service: 'facial',
     area: 'san-diego',
-    title: 'Facial in San Diego, CA | KIAMO Skin',
+    title: 'Facial in San Diego, CA | From $199 | KIAMO Skin',
     description:
       'Facials in San Diego from KIAMO Skin in Mission Hills. HydraFacial $259, dermaplaning $199, peels from $199. First visit $249. Licensed esthetician.',
     h1: 'Facial Treatments in San Diego, CA',
@@ -133,7 +133,7 @@ export const serviceAreaContentSanDiego: Record<string, ServiceAreaContent> = {
   'hydrafacial:san-diego': {
     service: 'hydrafacial',
     area: 'san-diego',
-    title: 'HydraFacial in San Diego, CA | KIAMO Skin',
+    title: 'HydraFacial in San Diego, CA | $259 | KIAMO Skin',
     description:
       'HydraFacial in San Diego on the Syndeo device. Medical-grade extraction, custom booster, LED included. $259, first visit $249. Request an appointment.',
     h1: 'HydraFacial in San Diego, CA',
@@ -224,7 +224,7 @@ export const serviceAreaContentSanDiego: Record<string, ServiceAreaContent> = {
   'chemical-peel:san-diego': {
     service: 'chemical-peel',
     area: 'san-diego',
-    title: 'Chemical Peels in San Diego, CA | KIAMO Skin',
+    title: 'Chemical Peels in San Diego, CA | From $199 | KIAMO Skin',
     description:
       'Chemical peels in San Diego for melasma and post-acne marks. LIRA Gentle Renewal $199, Advanced Peel $299. Calibrated for melanin-rich skin.',
     h1: 'Chemical Peels in San Diego, CA',
@@ -320,7 +320,7 @@ export const serviceAreaContentSanDiego: Record<string, ServiceAreaContent> = {
   'microneedling:san-diego': {
     service: 'microneedling',
     area: 'san-diego',
-    title: 'Microneedling in San Diego, CA | KIAMO Skin',
+    title: 'Microneedling in San Diego, CA | $475 | KIAMO Skin',
     description:
       'Microneedling in San Diego with Procell. No RF heat, so no pigment trigger. Acne scars and texture, $475, series of three $1,199.',
     h1: 'Microneedling in San Diego, CA',
@@ -421,7 +421,7 @@ export const serviceAreaContentSanDiego: Record<string, ServiceAreaContent> = {
   'dermaplaning:san-diego': {
     service: 'dermaplaning',
     area: 'san-diego',
-    title: 'Dermaplaning in San Diego, CA | KIAMO Skin',
+    title: 'Dermaplaning in San Diego, CA | $199 | KIAMO Skin',
     description:
       'Dermaplaning in San Diego at KIAMO Skin. Sterile blade, no downtime, $199 as a full facial. Safe for every skin tone.',
     h1: 'Dermaplaning in San Diego, CA',
@@ -512,7 +512,7 @@ export const serviceAreaContentSanDiego: Record<string, ServiceAreaContent> = {
   'scalp-therapy:san-diego': {
     service: 'scalp-therapy',
     area: 'san-diego',
-    title: 'Scalp Treatment in San Diego, CA | KIAMO Skin',
+    title: 'Scalp Treatment in San Diego, CA | $599 | KIAMO Skin',
     description:
       'Keravive scalp treatment in San Diego for flaking, buildup and hard water residue. $599, series of three $1,499. Take-home spray included.',
     h1: 'Scalp Treatments in San Diego, CA',
@@ -603,7 +603,7 @@ export const serviceAreaContentSanDiego: Record<string, ServiceAreaContent> = {
   'dmk-enzyme-therapy:san-diego': {
     service: 'dmk-enzyme-therapy',
     area: 'san-diego',
-    title: 'DMK Enzyme Therapy in San Diego, CA | KIAMO Skin',
+    title: 'DMK Enzyme Therapy in San Diego, CA | $279 | KIAMO Skin',
     description:
       'DMK enzyme therapy in San Diego to rebuild a damaged skin barrier. Level 1 $279, deeper levels by consultation. Licensed esthetician.',
     h1: 'DMK Enzyme Therapy in San Diego, CA',
@@ -694,7 +694,7 @@ export const serviceAreaContentSanDiego: Record<string, ServiceAreaContent> = {
   'acne-treatment:san-diego': {
     service: 'acne-treatment',
     area: 'san-diego',
-    title: 'Acne Treatment in San Diego, CA | KIAMO Skin',
+    title: 'Acne Treatment in San Diego, CA | From $199 | KIAMO Skin',
     description:
       'Acne treatment in San Diego from KIAMO Skin. HydraFacial for congestion, peels for dark marks, microchanneling for scarring. From $199.',
     h1: 'Acne Treatment in San Diego, CA',
@@ -881,7 +881,7 @@ export const serviceAreaContentSanDiego: Record<string, ServiceAreaContent> = {
   'melasma-treatment:san-diego': {
     service: 'melasma-treatment',
     area: 'san-diego',
-    title: 'Melasma Treatment in San Diego, CA | KIAMO Skin',
+    title: 'Melasma Treatment in San Diego, CA | From $199 | KIAMO Skin',
     description:
       'Melasma treatment in San Diego at KIAMO Skin. Peel series paced to the barrier, no heat. Corrective, not lightening. Request an appointment.',
     h1: 'Melasma Treatment in San Diego, CA',

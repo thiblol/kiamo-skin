@@ -84,6 +84,7 @@ export const GET: APIRoute = ({ site }) => {
     '',
     '## Core pages',
     '',
+    `- [Pricing](${url('/pricing/')}): every published treatment price, what each price covers, and which treatments are priced at consultation.`,
     `- [Appointments](${url('/book/')}): how booking works, what to do before a first visit, and the request form.`,
     `- [About the studio](${url('/about/')}): who performs the work, the consultation protocol, and the scope of practice.`,
     `- [Contact and directions](${url('/contact/')}): the address, parking, arrival and the ways to reach the studio.`,

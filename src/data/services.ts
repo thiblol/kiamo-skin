@@ -613,7 +613,7 @@ export const services: Service[] = [
     name: 'Keravive Scalp Therapy',
     serviceType: 'Scalp treatment',
     category: 'Scalp',
-    title: 'Keravive Scalp Therapy for Buildup and Flaking | KIAMO Skin',
+    title: 'Keravive Scalp Treatment Cost | $599 | KIAMO Skin',
     description:
       'Keravive scalp treatment from KIAMO Skin for dandruff, flaking, hair thinning and hard water buildup. $599. Request an appointment.',
     headline: 'Keravive Scalp Therapy — Clear Flaking, Buildup, and Irritation',

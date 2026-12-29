@@ -27,7 +27,7 @@ export const serviceAreaContentMelasmaA: Record<string, ServiceAreaContent> = {
     area: 'la-jolla',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Melasma Treatment in La Jolla | KIAMO Skin',
+    title: 'Melasma Treatment in La Jolla | From $199 | KIAMO Skin',
     description:
       'Melasma treatment in La Jolla — gentle LIRA peels from $199, paced four to six weeks apart. Twenty minutes south in Mission Hills. Request an appointment.',
     h1: 'Melasma Treatment in La Jolla — Two Kinds of Sun, One Plan',
@@ -113,7 +113,7 @@ export const serviceAreaContentMelasmaA: Record<string, ServiceAreaContent> = {
     area: 'encinitas',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Melasma Treatment in Encinitas | KIAMO Skin',
+    title: 'Melasma Treatment in Encinitas | From $199 | KIAMO Skin',
     description:
       'Melasma treatment in Encinitas — gentle LIRA peels from $199, paced four to six weeks apart, 30 minutes south in Mission Hills. Request an appointment.',
     h1: 'Melasma Treatment in Encinitas — Where the Sun Is Part of the Routine',
@@ -201,7 +201,7 @@ export const serviceAreaContentMelasmaA: Record<string, ServiceAreaContent> = {
     area: 'carlsbad',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Melasma Treatment in Carlsbad | KIAMO Skin',
+    title: 'Melasma Treatment in Carlsbad | From $199 | KIAMO Skin',
     description:
       'Melasma treatment in Carlsbad — a gentle LIRA peel series from $199, dated as a block. 35-40 minutes south in Mission Hills. Request a visit.',
     h1: 'Melasma Treatment in Carlsbad — A Series Scheduled Before It Starts',
@@ -288,7 +288,7 @@ export const serviceAreaContentMelasmaA: Record<string, ServiceAreaContent> = {
     area: 'chula-vista',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Melasma Treatment in Chula Vista | KIAMO Skin',
+    title: 'Melasma Treatment in Chula Vista | From $199 | KIAMO Skin',
     description:
       'Melasma treatment in Chula Vista — gentle LIRA peels from $199 for melanin-rich skin, paced four to six weeks apart. Request an appointment.',
     h1: 'Melasma Treatment in Chula Vista — Inland Heat, Coastal Drive',
@@ -376,7 +376,7 @@ export const serviceAreaContentMelasmaA: Record<string, ServiceAreaContent> = {
     area: 'del-mar',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Melasma Treatment in Del Mar | KIAMO Skin',
+    title: 'Melasma Treatment in Del Mar | From $199 | KIAMO Skin',
     description:
       'Melasma treatment for Del Mar clients — gentle LIRA peels from $199, scheduled before the fair season. 25 minutes south in Mission Hills. Request a visit.',
     h1: 'Melasma Treatment in Del Mar — Built Around the Event Calendar',

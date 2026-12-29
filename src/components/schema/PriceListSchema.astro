@@ -1,0 +1,88 @@
+---
+/**
+ * The price list, as an OfferCatalog.
+ *
+ * WHY THIS EXISTS ALONE
+ *
+ * A price page that only renders prices as text is a page an answer engine
+ * has to parse. An OfferCatalog says the same thing in the shape a machine
+ * can read: a name, a number, a currency, and the service the number
+ * belongs to.
+ *
+ * That matters here because the studio's published prices are its AI-citation
+ * asset. When Google answered "how much does a facial cost in San Diego" with
+ * a tiered price table, the tiers in that answer came from this studio's own
+ * menu — KIAMO Skin was the lead citation on the answer it had already taken
+ * from the site. The page that holds the menu should therefore be the page
+ * that says it most legibly, in both senses of the word.
+ *
+ * Note what is NOT here: no `aggregateRating`, no `reviewCount`, no
+ * `ratingValue`. The studio's rating is a fact about the studio and is
+ * published as visible text, linked to the Google listing so a reader can
+ * check it. Schema-claimed review counts are a separate and forbidden thing.
+ */
+import { absolute, businessId } from '../../config/urls';
+
+interface Props {
+  /** The catalog's name. */
+  name: string;
+  /** One line describing what the catalog covers. */
+  description: string;
+  /** One entry per published price. */
+  items: {
+    name: string;
+    /** The price as it is printed, e.g. "$259". */
+    price: string;
+    /** What the price buys. */
+    description: string;
+    /** The page for the treatment this price is for. */
+    path: string;
+  }[];
+}
+
+const { name, description, items } = Astro.props;
+const site = Astro.site;
+const url = absolute(Astro.url.pathname, site);
+
+/**
+ * The numeric part of a printed price.
+ *
+ * "$259" is 259. "$1,499" is 1499. "From $199" is 199. "Pricing at
+ * consultation." has no number, and a price with no number is not an offer,
+ * so it is left out of the catalog rather than published as a null.
+ */
+const amount = (printed: string): number | null => {
+  const match = printed.replace(/,/g, '').match(/\$?(\d+)/);
+  return match ? Number(match[1]) : null;
+};
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'OfferCatalog',
+  '@id': `${url}#catalog`,
+  name,
+  description,
+  url,
+  numberOfItems: items.length,
+  isPartOf: { '@id': businessId(site) },
+  itemListElement: items.map((item) => {
+    const price = amount(item.price);
+    return {
+      '@type': 'Offer',
+      name: item.name,
+      description: item.description,
+      ...(price
+        ? { price, priceCurrency: 'USD' }
+        : {}),
+      itemOffered: {
+        '@type': 'Service',
+        name: item.name,
+        description: item.description,
+        url: absolute(item.path, site),
+      },
+    };
+  }),
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(schema)} slot="head" />

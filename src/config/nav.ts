@@ -31,6 +31,7 @@ export const serviceLinks = [
 
 export const primaryNav = [
   { label: 'Services', href: '/services/' },
+  { label: 'Pricing', href: '/pricing/' },
   { label: 'Areas We Serve', href: '/service-areas/' },
   { label: 'Results', href: '/gallery/' },
   { label: 'Reviews', href: '/reviews/' },

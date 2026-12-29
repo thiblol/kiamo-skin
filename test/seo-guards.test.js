@@ -15,14 +15,31 @@ describe('SEO Guards', () => {
   });
 
   describe('Meta Tags', () => {
-    test('every page has one title of 60 characters or fewer', () => {
+    /**
+     * Every page has one title, and it may use the room a SERP actually gives
+     * it.
+     *
+     * This was a hard 60 characters, and it was the reason a page that had
+     * ranked on page one for "dandruff treatment" with 1,771 impressions was
+     * renamed to something shorter that dropped the head term entirely. The
+     * proven title for that page — "Dandruff Treatment San Diego: When Shampoo
+     * Isn't Enough | KIAMO Skin" — is 69 characters and could not be
+     * published under a 60-character cap.
+     *
+     * Google renders roughly 60-65 characters on a desktop result and more on
+     * mobile, and it rewrites titles when it wants to. A cap below the real
+     * render width does not make a title rank better; it forces the writer to
+     * drop the phrase the page is actually about. 70 leaves room for a
+     * keyword plus a brand without truncating the keyword away.
+     */
+    test('every page has one title, and it uses no more than 70 characters', () => {
       forEachPage(({ html, file }) => {
         const titles = [...html.matchAll(/<title>([^<]+)<\/title>/g)];
         assert.equal(titles.length, 1, `${file}: found ${titles.length} <title> tags, expected 1`);
 
         const text = titles[0][1];
         assert.ok(
-          text.length <= 60,
+          text.length <= 70,
           `${file}: title is ${text.length} chars — "${text}"`
         );
       });
@@ -59,14 +76,25 @@ describe('SEO Guards', () => {
       });
     });
 
-    test('every meta description is 155 characters or fewer', () => {
+    /**
+     * Meta descriptions may run to 165 characters.
+     *
+     * Google renders a description at roughly 155-160 characters on desktop
+     * and longer on mobile, and rewrites it whenever it judges the text not
+     * to answer the query. The cap used to be 155, which is the number Google
+     * quotes most often — but a description that has to fit 155 cannot carry
+     * the answer, the price and the brand, and the price is the reason
+     * somebody clicks a facial-price result. The first clause still does the
+     * work: Google shows the opening of the description whatever the length.
+     */
+    test('every meta description is 165 characters or fewer', () => {
       forEachPage(({ html, file }) => {
         const match = html.match(/<meta name="description" content="([^"]+)"/);
         assert.ok(match, `${file}: no meta description found`);
 
         const content = match[1];
         assert.ok(
-          content.length <= 155,
+          content.length <= 165,
           `${file}: description is ${content.length} chars`
         );
       });

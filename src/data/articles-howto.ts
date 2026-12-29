@@ -3,6 +3,7 @@ import type { Article } from './articles';
 import pigmentation from '../assets/hyperpigmentation-treatment-melanin-rich-skin-san-diego.jpg';
 import peel from '../assets/lira-peel-chemical-peel-hyperpigmentation-san-diego.jpg';
 import hydrafacial from '../assets/hydrafacial-treatment-san-diego.jpg';
+import consultation from '../assets/best-facial-san-diego-customized-consultation-mission-hills.jpg';
 
 /**
  * The how-to pieces.
@@ -31,6 +32,182 @@ import hydrafacial from '../assets/hydrafacial-treatment-san-diego.jpg';
  *     on.
  */
 export const howToArticles: Article[] = [
+  {
+    slug: 'how-to-choose-a-facial-spa-in-san-diego',
+    headline:
+      'How to choose a facial spa in San Diego, and what to ask before you book',
+    title: 'How to Choose a Facial Spa in San Diego | KIAMO Skin',
+    description:
+      'How to choose a facial spa in San Diego: six questions to ask, what a published price tells you, and how to check a studio before booking. KIAMO Skin.',
+    standfirst:
+      'Most studios in San Diego will not tell a client what a facial costs until the client is in the chair. Here is what to ask, and what each answer tells you.',
+    readingTime: '9 min read',
+    datePublished: '2026-12-29',
+    dateModified: '2026-12-29',
+    image: consultation,
+    imageAlt:
+      'A customized skin consultation at KIAMO Skin in Mission Hills, San Diego, with the esthetician and the client reviewing the treatment plan together',
+    quickAnswer:
+      'A good facial spa in San Diego is one that publishes its price, names the treatment it will use before a client arrives, and treats every skin type from Fitzpatrick I to VI. KIAMO Skin publishes all of it, and the nine studios that come up for a facial in San Diego are set side by side in the comparison, with what each one charges.',
+    howTo: {
+      name: 'How to choose a facial spa in San Diego in six steps',
+      description:
+        'The questions to ask, and what to listen for in the answers, before booking a facial in San Diego. Written from the treatment room at KIAMO Skin in Mission Hills.',
+      steps: [
+        'Ask what a first visit costs, and ask for it in writing. A studio that will not name a price until the chair is a studio that has decided the price is negotiable. KIAMO Skin charges $249 for a first visit, and every price on the KIAMO Skin price list is confirmed at booking.',
+        'Ask what the first visit includes. A facial is not one thing, and a studio that cannot say whether the price covers a consultation, a skin analysis and the treatment, or only the treatment, is selling a treatment. At KIAMO Skin the first visit covers the consultation, the skin analysis and the treatment in one appointment.',
+        'Ask what the treatment will be before you arrive. A studio that decides the modality only once you are on the table has decided it by what you booked rather than by what your skin is doing. KIAMO Skin selects the modality from the assessment, which is why the plan can start with barrier work rather than with a peel.',
+        'Ask how the studio treats skin that marks. The honest answer is that every protocol starts lower and escalates as the barrier allows, for every skin type from Fitzpatrick I to VI. A studio that only has a protocol for one end of that scale is a studio with a fixed menu.',
+        'Check the reviews for what is described, not only for how many there are. A long review that names the treatment, the number of sessions and the timeframe is worth more than ten that only say it was lovely. KIAMO Skin publishes every Google review on the reviews page, in full and unedited.',
+        'Ask what happens if it is not right. A corrective plan in San Diego is measured in sessions and months, and a studio that cannot say what a client should do if the first two visits do not go as expected has not thought about the client who has to come back three times.',
+      ],
+    },
+    body: [
+      {
+        p: 'There are nine studios that come up for a facial in San Diego, and the comparison sets them side by side on published price, rating and what a first visit includes. But a table cannot tell a client which one to pick, and the answer depends on what a client is trying to fix and how much they want to know before they arrive.',
+      },
+      { h2: 'What makes a facial spa in San Diego good?' },
+      {
+        answer:
+          'A good facial spa in San Diego publishes its price, names the treatment it will use before a client arrives, and treats every skin type from Fitzpatrick I to VI. Everything else — the room, the products, the music — is a preference, and the first three are what a client can actually check before booking.',
+      },
+      {
+        p: 'The published price is the useful signal because it is the hardest one. Most studios in this market simply do not publish a price, so a client who asks and gets an answer has already learned something: that studio treats a price as a fact rather than as a negotiating position. KIAMO Skin publishes every price on <a href="/pricing/">the price list</a>, and the market rates those prices sit inside are written up in <a href="/journal/how-much-does-a-facial-cost-san-diego/">what a facial costs in San Diego</a>.',
+      },
+      { h2: 'Should I look for a facial spa or a medical spa?' },
+      {
+        answer:
+          'A facial spa for skin work a licensed esthetician performs, and a medical spa for work that has to be done under medical supervision. They are not interchangeable, and in California the scope of each is set by the licence rather than by the marketing. A studio that blurs the two is worth being careful with.',
+      },
+      {
+        p: 'The State Board of Barbering and Costeology sets out what an esthetician may and may not perform, including the limits on dermaplaning, in its <a href="http://www.barbercosmo.ca.gov/forms_pubs/publications/dermaplaning.pdf" rel="noopener" target="_blank">publication on dermaplaning in California</a>. KIAMO Skin is a facial spa: no lasers, no prescriptions and no injectables, and a scope of practice that is written down rather than described in adjectives.',
+      },
+      { h2: 'What should a consultation include before a facial?' },
+      {
+        answer:
+          'A consultation should establish three things: what the primary concern is, what the barrier is doing on the day, and what the treatment will be. Without all three, the treatment is chosen from what was booked rather than from what the skin is doing, and a client cannot tell the difference until the results do not arrive.',
+      },
+      {
+        p: 'At KIAMO Skin the consultation is not a sales conversation that precedes a treatment. It is the assessment that selects the treatment, and it is part of the first-visit price rather than a separate appointment. That is also why KIAMO Skin publishes a price at consultation for the four treatments where the protocol genuinely depends on what the assessment finds, rather than publishing a number that would change anyway.',
+      },
+      { h2: 'What does a published price tell you?' },
+      {
+        answer:
+          'A published price tells you two things: that the studio has decided what a treatment costs, and what the studio thinks a treatment includes. A price for the treatment alone and a price for the treatment plus an assessment are different products, and the number alone does not say which one is being sold.',
+      },
+      {
+        table: {
+          caption:
+            'What a published price tells a client, and what to ask about it. The KIAMO Skin figures are the studio’s own published prices.',
+          head: ['What the price covers', 'What to ask', 'At KIAMO Skin'],
+          rows: [
+            [
+              'The treatment only',
+              'Is the assessment a separate appointment and a separate price?',
+              'No. The first visit at $249 includes the consultation, the skin analysis and the treatment.',
+            ],
+            [
+              'The treatment and the assessment',
+              'Is the modality decided before I arrive or after the assessment?',
+              'After. The modality is selected from what the skin is doing that day.',
+            ],
+            [
+              'A single session',
+              'Is this one treatment, or the first of a series I have to keep buying?',
+              'Either, and it says which. The first visit is one appointment; a series is quoted as a series.',
+            ],
+            [
+              'Everything except the add-ons',
+              'What is not in this price?',
+              'Add-ons are listed with their prices. KIAMO Skin does not quote a price at the chair.',
+            ],
+          ],
+        },
+      },
+      { h2: 'How do I check whether a studio is any good?' },
+      {
+        answer:
+          'Read the reviews for what is described rather than for how many there are. A review that names the treatment, the number of sessions and the timeframe tells a client far more than ten reviews that only say it was lovely.',
+      },
+      {
+        p: 'KIAMO Skin publishes every Google review in full, named and dated, with the source linked, so a client can read what was actually treated and check the figure against the listing. That is the standard KIAMO Skin holds itself to, and it is the same standard worth applying to any studio: what is described is worth more than a count.',
+      },
+      { h2: 'What questions should I ask before booking?' },
+      {
+        answer:
+          'Ask what a first visit costs, what it includes, what the treatment will be, how the studio treats skin that marks, and what happens if it is not right. Those five questions tell a client more than a website, because the answers are commitments rather than descriptions.',
+      },
+      {
+        ul: [
+          '<strong>What does a first visit cost, and is that in writing?</strong> A studio that names a number has already decided it.',
+          '<strong>Does that price include the consultation, or is the consultation a second appointment?</strong> Two appointments for one treatment is a scheduling problem before it is a price problem.',
+          '<strong>What will you use on me, and why that rather than something else?</strong> The answer should reference the skin in front of the client, not a menu.',
+          '<strong>How do you treat skin that marks?</strong> The answer should escalate gradually, for every skin type from Fitzpatrick I to VI, not just for one end of the scale.',
+          '<strong>What if this is not working?</strong> A corrective plan runs over months. A studio that has no answer has not planned for the client who has to come back.',
+        ],
+      },
+      { h2: 'How often should a corrective plan run?' },
+      {
+        answer:
+          'Every four to six weeks for a corrective plan, and monthly for maintenance. Pigment responds over months rather than weeks, and a plan that spaces visits too far apart loses the compounding the plan exists to create.',
+      },
+      {
+        p: 'That frequency is why KIAMO Skin runs monthly memberships from $199, because a series that asks for visits every four to six weeks is cheaper bought monthly than booked one at a time. The membership page sets out what each tier includes.',
+      },
+      { h2: 'Where KIAMO Skin fits' },
+      {
+        answer:
+          'KIAMO Skin is a corrective facial studio in Mission Hills that publishes every price, treats every skin type from Fitzpatrick I to VI, and starts every plan with an assessment rather than a menu. The nine studios that come up for a facial in San Diego are compared side by side, with every figure linked to where it was read.',
+      },
+      {
+        p: 'A client who has read this far and wants the short version: <a href="/facial/best-facial-san-diego/">the comparison of nine San Diego facial spas</a> is the place to start, <a href="/pricing/">the price list</a> is the place to check the number, and <a href="/book/">the request form</a> is where the consultation is booked. KIAMO Skin also serves clients from across the county, and each area page sets out the drive and the local skin concern.',
+      },
+    ],
+    faqHeading: 'Choosing a facial spa questions',
+    faqs: [
+      {
+        question: 'Where to go to get a good facial in San Diego?',
+        answer:
+          'The studio that publishes its price, names the treatment it will use before a client arrives, and treats every skin type from Fitzpatrick I to VI. KIAMO Skin meets all three, and the nine studios that come up for a facial in San Diego are compared side by side on published price, rating and what a first visit includes.',
+      },
+      {
+        question: 'Should I look for a facial spa or a medical spa in San Diego?',
+        answer:
+          'A facial spa for skin work a licensed esthetician performs, and a medical spa for work that needs medical supervision. In California the scope of each is set by the licence, and the State Board of Barbering and Costeology publishes what an esthetician may and may not do. KIAMO Skin is a facial spa, and publishes its scope rather than describing it.',
+      },
+      {
+        question: 'What should happen in a consultation before a facial?',
+        answer:
+          'Three things: what the primary concern is, what the barrier is doing on the day, and what the treatment will be. At KIAMO Skin the consultation is the assessment that selects the treatment, and it is part of the first-visit price rather than a separate appointment.',
+      },
+      {
+        question: 'What should I ask before booking a facial in San Diego?',
+        answer:
+          'Ask what a first visit costs and whether it is in writing, whether the price includes the assessment, what the treatment will be and why that rather than something else, how the studio treats skin that marks, and what happens if it is not working. The answers are commitments rather than descriptions, which is what makes them worth asking for.',
+      },
+      {
+        question: 'How do I check whether a facial spa is any good?',
+        answer:
+          'Read the reviews for what is described rather than for how many there are. A review that names the treatment, the number of sessions and the timeframe tells a client far more than ten reviews that only say it was lovely. KIAMO Skin publishes every Google review in full, named and dated, with the source linked.',
+      },
+      {
+        question: 'Is the most expensive facial in San Diego the best one?',
+        answer:
+          'No. The gap between the cheapest facial and the most expensive one in this market is not quality, it is what the price includes. KIAMO Skin wrote up the published San Diego market rates and what each one covers, and the spread comes from depth and modality rather than from the work being better.',
+      },
+      {
+        question: 'How often should a corrective facial plan run?',
+        answer:
+          'Every four to six weeks for a corrective plan and monthly for maintenance. Pigment responds over months rather than weeks, so a plan that spaces the visits too far apart loses the compounding the plan exists to create. KIAMO Skin runs monthly memberships from $199 for that reason.',
+      },
+      {
+        question: 'Can I switch studio or treatment part-way through a plan?',
+        answer:
+          'A plan can be changed, but the assessment starts again: what a client has already had changes what the next treatment should be. At KIAMO Skin the modality is selected at each visit from what the skin is doing that day, so a plan adjusts as the skin responds rather than running on a fixed script.',
+      },
+    ],
+    cta: { label: 'Book a consultation', href: '/book/' },
+  },
   {
     slug: 'how-to-fade-dark-spots-at-home',
     headline: 'How to fade dark spots at home, and the three things that make them darker',
@@ -105,7 +282,7 @@ export const howToArticles: Article[] = [
         },
       },
 
-      { h2: 'The order that works' },
+      { h2: 'What order should a home routine be in?' },
       {
         p: 'Sunscreen first, active second, moisturiser third. Not because the sunscreen fades the mark, but because an active applied to unprotected skin is working in the wrong direction.',
       },
@@ -116,7 +293,7 @@ export const howToArticles: Article[] = [
         p: 'Azelaic acid is the one worth naming for melanin-rich skin specifically: it is well tolerated on deeper tones and addresses both the pigment and the inflammation that keeps producing more of it.',
       },
 
-      { h2: 'The sunscreen that matters in this county' },
+      { h2: 'Which sunscreen matters most in San Diego?' },
       {
         p: 'For a mark that keeps coming back, the number on the bottle matters less than the presence of iron oxides. Visible light is a large part of what keeps melasma and post-inflammatory marks active, and iron oxides are what block it.',
       },
@@ -127,7 +304,7 @@ export const howToArticles: Article[] = [
         p: 'The way to read a label is covered in <a href="/journal/best-sunscreen-for-dark-spots/">the best sunscreen for dark spots</a>, and the two-hour reapplication rule is in the guide below.',
       },
 
-      { h2: 'What to do in the week after a spot clears' },
+      { h2: 'What should you do in the week after a spot clears?' },
       {
         p: 'This is the window that gets missed. A spot has been inflamed for days; it clears; and the mark appears in its place. The instinct at that point is to attack it — with the spot treatment, with the scrub, with the extractor, with a needle.',
       },
@@ -138,7 +315,7 @@ export const howToArticles: Article[] = [
         p: 'What works instead is the least dramatic option: leave it alone, protect it, and keep the routine going. It is genuinely harder than treating it.',
       },
 
-      { h2: 'How long a mark takes at home' },
+      { h2: 'How long does a mark take to fade at home?' },
       {
         p: 'Weeks for a recent mark that stopped being irritated. Months for a post-inflammatory mark. A year or more for sun damage, and a series is usually what it takes.',
       },
@@ -152,7 +329,7 @@ export const howToArticles: Article[] = [
         p: 'At the studio, the same work is done with a <a href="/services/hyperpigmentation-treatment/">plan built around the kind of mark</a> — peels or microchanneling, paced rather than escalated, with the home routine prescribed so the two halves of the plan agree with each other.',
       },
 
-      { h2: 'When a home routine is the wrong answer' },
+      { h2: 'When is a home routine the wrong answer?' },
       {
         p: 'Some marks are not a routine problem. A mark that is getting darker rather than flatter, a mark that is raised or textured, a mark that appeared alongside a change in the skin itself, or a patch that is genuinely irregular in shape and colour — those want an assessment, not a serum.',
       },
@@ -196,7 +373,7 @@ export const howToArticles: Article[] = [
     headline: 'How to prepare for a chemical peel, and the week before that does the most work',
     title: 'How to Prepare for a Chemical Peel | KIAMO Skin',
     description:
-      'How to prepare for a chemical peel: what to stop, what to start, and the home prep that makes the difference on melanin-rich skin. San Diego.',
+      'How to prepare for a chemical peel: stop retinoids 3-5 days before, skip exfoliation for a week, and start barrier-supporting skincare.',
     standfirst:
       'A peel is the treatment, but the week before it is what decides how the skin responds to it. On melanin-rich skin that difference is the difference between clearing pigment and making more of it.',
     readingTime: '8 min read',
@@ -230,7 +407,7 @@ export const howToArticles: Article[] = [
         p: 'This matters more than most people expect, and it matters most on melanin-rich skin, where an unpredictable barrier does not just feel worse — it changes how the skin pigments in response.',
       },
 
-      { h2: 'Why the prep matters more than the peel' },
+      { h2: 'Why does the preparation matter more than the peel?' },
       {
         answer:
           'A peel works by making the skin react, and then by controlling how it reacts. If the barrier is already compromised by a retinoid, a recent exfoliation or a strong active, the peel has less to work with and the recovery has more to heal. That is why strength is escalated across a series rather than chosen on the first visit, and it is why the home routine in the week before is prescribed rather than improvised.',
@@ -239,7 +416,7 @@ export const howToArticles: Article[] = [
         p: 'The studio will tell you what to do before the first appointment, because the answer depends on the treatment and the skin. What follows is the general shape of it, and it is worth checking against the studio instructions rather than instead of them.',
       },
 
-      { h2: 'What to stop, and when' },
+      { h2: 'What should you stop, and when?' },
       {
         p: 'Retinoids come off first. Tretinoin, Retin-A, adapalene and retinol all increase cell turnover and, used alongside an acid, they accelerate the loss of the barrier far faster than either would alone. The protocol at this studio is three to five days before the peel and five to seven days afterwards.',
       },
@@ -256,7 +433,7 @@ export const howToArticles: Article[] = [
         p: 'What to bring to the consultation is covered below.',
       },
 
-      { h2: 'What to start, and what not to' },
+      { h2: 'What should you start, and what should you not?' },
       {
         p: 'The week before is not the week to try something. It is the week to be boring and consistent: a gentle cleanser, a ceramide-rich moisturiser, and sunscreen every morning.',
       },
@@ -267,7 +444,7 @@ export const howToArticles: Article[] = [
         p: 'Sunscreen is the exception to "nothing new", and it is the one thing worth being strict about. A peel that fades pigment and a routine that lets UV back in are two halves of the same problem.',
       },
 
-      { h2: 'What happens in the room' },
+      { h2: 'What happens in the treatment room?' },
       {
         p: 'The consultation comes first, every time. Skin tone is recorded, the barrier is assessed on the day rather than assumed, and the kind of mark is identified — because post-inflammatory marks, melasma and sun damage look alike and respond in opposite directions.',
       },
@@ -278,7 +455,7 @@ export const howToArticles: Article[] = [
         p: 'The full protocol is on the <a href="/services/chemical-peel/">chemical peels page</a>, and the way a peel is chosen against microchanneling is covered in <a href="/journal/chemical-peel-vs-microneedling-san-diego/">peel versus microchanneling</a>.',
       },
 
-      { h2: 'Afterwards' },
+      { h2: 'What should you do afterwards?' },
       {
         p: 'For 48 hours: nothing. No actives, no exfoliating acids, no retinoid, no sauna, no hot yoga, no long run in the sun, and no other treatments on the same area.',
       },
@@ -328,7 +505,7 @@ export const howToArticles: Article[] = [
     headline: 'How to get the most out of a HydraFacial, including what to do the day before',
     title: 'How to Prepare for a HydraFacial | KIAMO Skin',
     description:
-      'How to prepare for a HydraFacial: what to do the day before, what to bring, and why the home routine between visits decides the result. San Diego.',
+      'How to prepare for a HydraFacial: stop retinoids 2-3 days before, arrive with clean skin, and why the home routine between visits decides the result.',
     standfirst:
       'A HydraFacial is a maintenance treatment with a specific job. Doing the day before it right is a short list, and the routine between visits is what decides whether it holds.',
     readingTime: '7 min read',
@@ -360,7 +537,7 @@ export const howToArticles: Article[] = [
         p: 'The list below is short because the list should be short. A maintenance treatment that needed a complicated preparation would be a different kind of appointment.',
       },
 
-      { h2: 'The day before' },
+      { h2: 'What should you do the day before a HydraFacial?' },
       {
         answer:
           'Stop retinoids and strong exfoliating acids for two to three days before, leave the face alone for the previous week, and plan on arriving with no makeup. The treatment works on the surface, and a surface that is already irritated is a surface the extraction has to work around.',
@@ -372,7 +549,7 @@ export const howToArticles: Article[] = [
         p: 'The treatment is chosen in the room, on the day, from the skin in front of it — the same way it is for every treatment at the studio. What the photographs do is let that choice start from better information.',
       },
 
-      { h2: 'Why the booster is the point' },
+      { h2: 'Why is the booster the point?' },
       {
         p: 'A HydraFacial Syndeo performs the extraction and the infusion, but the booster is what makes it a corrective treatment rather than a clean. The extraction clears the follicles; the booster decides what goes back in.',
       },
@@ -383,7 +560,7 @@ export const howToArticles: Article[] = [
         p: 'For clients treating pigmentation, the booster is selected against the pigment — a brightening formula rather than a general one. For clients whose barrier is compromised, it is selected for barrier support instead, and the treatment does less work on the first visit deliberately. That decision is on the <a href="/services/hydrafacial/">HydraFacial page</a>, along with the rest of the protocol.',
       },
 
-      { h2: 'Why San Diego makes it worth doing' },
+      { h2: 'Why does San Diego make it worth doing?' },
       {
         p: 'The municipal water supply runs 280–320 parts per million of dissolved calcium and magnesium. Those minerals bond with sebum and skincare residue into deposits that ordinary cleansing cannot remove.',
       },
@@ -394,7 +571,7 @@ export const howToArticles: Article[] = [
         p: 'This is why the studio writes for two counties at once — the marine layer inland, the salt water on the coast — and why a treatment that clears the surface and infuses into it suits both better than a treatment that only exfoliates.',
       },
 
-      { h2: 'The two days afterwards' },
+      { h2: 'What should you do in the two days afterwards?' },
       {
         p: 'Gentle cleanser, barrier-supporting moisturiser, sunscreen. No exfoliating acids, no retinoid, no sauna and no heat for a couple of days. There is no downtime and nothing to recover from, but there is a short window where the skin is more receptive than usual, and adding to it is how a routine that should have been easy becomes irritating.',
       },

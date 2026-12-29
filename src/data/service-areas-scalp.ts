@@ -26,7 +26,7 @@ export const serviceAreaContentScalp: Record<string, ServiceAreaContent> = {
     area: 'la-jolla',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Scalp Therapy in La Jolla | KIAMO Skin',
+    title: 'Scalp Therapy in La Jolla | $599 | KIAMO Skin',
     description:
       "Keravive scalp therapy for La Jolla clears salt and hard water buildup. San Diego tap water runs 16 grains per gallon. $599. Request an appointment.",
     h1: 'Scalp Therapy in La Jolla — For People Who Swim in January',
@@ -123,7 +123,7 @@ export const serviceAreaContentScalp: Record<string, ServiceAreaContent> = {
     area: 'encinitas',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Scalp Therapy in Encinitas | KIAMO Skin',
+    title: 'Scalp Therapy in Encinitas | $599 | KIAMO Skin',
     description:
       "Keravive scalp therapy for Encinitas clears salt and sunscreen residue at the follicle. Tap water runs 16 grains per gallon. $599. Request an appointment.",
     h1: 'Scalp Therapy in Encinitas — Salt and Sunscreen, Treated at the Follicle',
@@ -221,7 +221,7 @@ export const serviceAreaContentScalp: Record<string, ServiceAreaContent> = {
     area: 'carlsbad',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Scalp Therapy in Carlsbad | KIAMO Skin',
+    title: 'Scalp Therapy in Carlsbad | $599 | KIAMO Skin',
     description:
       "Keravive scalp therapy for Carlsbad clears hard water buildup from the follicle. Tap water runs 16 grains per gallon. $599. Request an appointment.",
     h1: 'Scalp Therapy in Carlsbad — A Series Scheduled as One Block',
@@ -318,7 +318,7 @@ export const serviceAreaContentScalp: Record<string, ServiceAreaContent> = {
     area: 'pacific-beach',
     datePublished: '2026-11-21',
     dateModified: '2026-11-21',
-    title: 'Scalp Therapy in Pacific Beach | KIAMO Skin',
+    title: 'Scalp Therapy in Pacific Beach | $599 | KIAMO Skin',
     description:
       "Keravive scalp therapy for Pacific Beach clears salt, sunscreen and hard water buildup from the follicle. $599. Request an appointment.",
     h1: 'Scalp Therapy in Pacific Beach — Sunscreen, Salt and the Part Line',

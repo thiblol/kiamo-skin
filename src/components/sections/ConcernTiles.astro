@@ -45,6 +45,15 @@ const tiles = [
     <p class="t-eyebrow text-ink-soft">The treatments</p>
     <h2 class="t-h2 mt-5 max-w-[28ch]">Pigmentation, acne, barrier and scalp treatments in San Diego.</h2>
 
+    {/* The price list, linked from the section that says what each treatment
+        costs. The homepage is the page a crawler and a reader meet first, so
+        the one link it sends to the money page has to be here. */}
+    <p class="t-body mt-5">
+      KIAMO Skin publishes every price, and
+      <a href="/pricing/" class="underline hover:text-rose">the full price list</a> sets out what
+      each one covers.
+    </p>
+
     <ul class="mt-14 grid list-none grid-cols-2 gap-x-5 gap-y-10 p-0 md:grid-cols-4 md:gap-x-8">
       {
         tiles.map((tile, i) => (

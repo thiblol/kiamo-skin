@@ -26,7 +26,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:la-jolla': {
   service: 'facial',
   area: 'la-jolla',
-  title: 'Facial in La Jolla, San Diego | KIAMO Skin',
+  title: 'Facial in La Jolla, San Diego | From $199 | KIAMO Skin',
   description: 'Facials in La Jolla from KIAMO Skin in Mission Hills. HydraFacial, peels, dermaplaning, enzyme therapy. Licensed esthetician. Request an appointment.',
   h1: 'Facial in La Jolla, San Diego',
   opener: 'A facial for ocean-exposed skin, selected to fit the barrier on the day. Performed by Kiki, a California licensed esthetician.',
@@ -95,7 +95,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:encinitas': {
   service: 'facial',
   area: 'encinitas',
-  title: 'Facial in Encinitas, San Diego | KIAMO Skin',
+  title: 'Facial in Encinitas, San Diego | From $199 | KIAMO Skin',
   description: 'Facials in Encinitas from KIAMO Skin in Mission Hills. HydraFacial, peels, DMK and enzyme therapy for surf barrier repair. Request an appointment.',
   h1: 'Facial in Encinitas, San Diego',
   opener: 'A facial that treats barrier damage from surf and salt air, not a refresh that flattens it. Performed by Kiki, a California licensed esthetician.',
@@ -164,7 +164,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:carlsbad': {
   service: 'facial',
   area: 'carlsbad',
-  title: 'Facial in Carlsbad, San Diego | KIAMO Skin',
+  title: 'Facial in Carlsbad, San Diego | From $199 | KIAMO Skin',
   description: 'Facials in Carlsbad from KIAMO Skin in Mission Hills. HydraFacial, peels, dermaplaning, enzyme therapy for every skin type. Request an appointment.',
   h1: 'Facial in Carlsbad, San Diego',
   opener: 'A facial chosen for the skin rather than from a menu, with the full course mapped at the first appointment. Performed by Kiki, a California licensed esthetician.',
@@ -233,7 +233,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:chula-vista': {
   service: 'facial',
   area: 'chula-vista',
-  title: 'Facial in Chula Vista, San Diego | KIAMO Skin',
+  title: 'Facial in Chula Vista, San Diego | From $199 | KIAMO Skin',
   description: 'Facials for Chula Vista clients at KIAMO Skin in San Diego. Melasma and pigmentation care for melanin-rich skin. From $199. Book a visit.',
   h1: 'Facial in Chula Vista — Corrective Care for Melanin-Rich Skin',
   opener: 'A facial that treats the melasma and uneven tone Chula Vista clients come in with, not a refresh that flattens the problem. Performed by Kiki, a California licensed esthetician.',
@@ -302,7 +302,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:del-mar': {
   service: 'facial',
   area: 'del-mar',
-  title: 'Facial in Del Mar, San Diego | KIAMO Skin',
+  title: 'Facial in Del Mar, San Diego | From $199 | KIAMO Skin',
   description: 'Facials in Del Mar from KIAMO Skin in Mission Hills. HydraFacial, peels, dermaplaning, enzyme therapy for every Fitzpatrick type. Request an appointment.',
   h1: 'Facial in Del Mar, San Diego',
   opener: 'A facial for sun damage and uneven tone, paced across a series. Performed by Kiki, a California licensed esthetician.',
@@ -371,7 +371,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:la-mesa': {
   service: 'facial',
   area: 'la-mesa',
-  title: 'Facial in La Mesa, San Diego | KIAMO Skin',
+  title: 'Facial in La Mesa, San Diego | From $199 | KIAMO Skin',
   description: 'Facials for La Mesa clients at KIAMO Skin in San Diego. Cumulative sun damage and melasma treatment. Lira peels from $199. Request an appointment.',
   h1: 'Facial in La Mesa — Correcting Cumulative Inland Sun Damage',
   opener: 'A facial that treats the sun damage La Mesa accumulates away from the marine layer, not a refresh that hides it for a day. Performed by Kiki, a California licensed esthetician.',
@@ -440,7 +440,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:north-park': {
   service: 'facial',
   area: 'north-park',
-  title: 'Facial in North Park, San Diego | KIAMO Skin',
+  title: 'Facial in North Park, San Diego | From $199 | KIAMO Skin',
   description: 'Facials in North Park from KIAMO Skin in Mission Hills. HydraFacial, peels, dermaplaning for pigmentation and acne scarring. Request an appointment.',
   h1: 'Facial in North Park, San Diego',
   opener: 'A facial ten minutes away, with the plan set around the skin rather than the calendar. Performed by Kiki, a California licensed esthetician.',
@@ -509,7 +509,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:point-loma': {
   service: 'facial',
   area: 'point-loma',
-  title: 'Facial in Point Loma, San Diego | KIAMO Skin',
+  title: 'Facial in Point Loma, San Diego | From $199 | KIAMO Skin',
   description: 'Facials in Point Loma from KIAMO Skin in Mission Hills. HydraFacial, peels and enzyme therapy for maritime skin. Request an appointment.',
   h1: 'Facial in Point Loma, San Diego',
   opener: 'A facial that rebuilds the barrier salt air and wind strip out of skin. Performed by Kiki, a California licensed esthetician.',
@@ -578,7 +578,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:pacific-beach': {
   service: 'facial',
   area: 'pacific-beach',
-  title: 'Facial in Pacific Beach, San Diego | KIAMO Skin',
+  title: 'Facial in Pacific Beach, San Diego | From $199 | KIAMO Skin',
   description: 'Facials in Pacific Beach from KIAMO Skin in Mission Hills. HydraFacial, peels and DMK for salt air and UV damage. Request an appointment.',
   h1: 'Facial in Pacific Beach, San Diego',
   opener: 'A facial for coastal sun damage and congestion, with the modifier selected for the skin on the day. Performed by Kiki, a California licensed esthetician.',
@@ -647,7 +647,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'facial:hillcrest': {
   service: 'facial',
   area: 'hillcrest',
-  title: 'Facial in Hillcrest, San Diego | KIAMO Skin',
+  title: 'Facial in Hillcrest, San Diego | From $199 | KIAMO Skin',
   description: 'Facials in Hillcrest from KIAMO Skin in Mission Hills. HydraFacial, peels, dermaplaning and enzyme therapy for every skin type. Request an appointment.',
   h1: 'Facial in Hillcrest, San Diego',
   opener: 'A facial five minutes away, chosen for uneven tone and texture rather than a fixed menu. Performed by Kiki, a California licensed esthetician.',
@@ -716,7 +716,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'hydrafacial:la-jolla': {
   service: 'hydrafacial',
   area: 'la-jolla',
-  title: 'HydraFacial for Ocean Swimmers La Jolla | KIAMO Skin',
+  title: 'HydraFacial for Ocean Swimmers La Jolla | $259 | KIAMO Skin',
   description: 'Daily ocean swimming strips the barrier. HydraFacial at KIAMO Skin in Mission Hills rebuilds hydration for La Jolla Cove swimmers. Request an appointment.',
   h1: 'HydraFacial for Ocean Swimmers in La Jolla: Barrier Repair After Salt Water',
   opener: 'Medical-grade extraction and hydration for ocean-exposed skin, with a booster chosen for the barrier. Performed by Kiki, a California licensed esthetician.',
@@ -1124,7 +1124,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'hydrafacial:la-mesa': {
   service: 'hydrafacial',
   area: 'la-mesa',
-  title: 'HydraFacial in La Mesa, San Diego | KIAMO Skin',
+  title: 'HydraFacial in La Mesa, San Diego | $259 | KIAMO Skin',
   description: 'HydraFacial in La Mesa from KIAMO Skin. Medical-grade extraction with a brightening booster for inland sun damage. $259. Book a visit.',
   h1: 'HydraFacial in La Mesa — Deep Extraction for Inland Sun Exposure',
   opener: 'Medical-grade extraction and hydration on a HydraFacial Syndeo, with a booster chosen for the skin. Performed by Kiki, a California licensed esthetician.',
@@ -1193,7 +1193,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'hydrafacial:carlsbad': {
   service: 'hydrafacial',
   area: 'carlsbad',
-  title: 'HydraFacial in Carlsbad, San Diego | KIAMO Skin',
+  title: 'HydraFacial in Carlsbad, San Diego | $259 | KIAMO Skin',
   description: 'HydraFacial in Carlsbad from KIAMO Skin in San Diego. Medical-grade extraction and hydration for north county skin. $259. Request an appointment.',
   h1: 'HydraFacial in Carlsbad — North County Skin, Treated Properly',
   opener: 'Medical-grade extraction and hydration on a HydraFacial Syndeo, with a booster chosen for the skin. Performed by Kiki, a California licensed esthetician.',
@@ -1262,7 +1262,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'hydrafacial:chula-vista': {
   service: 'hydrafacial',
   area: 'chula-vista',
-  title: 'HydraFacial in Chula Vista, San Diego | KIAMO Skin',
+  title: 'HydraFacial in Chula Vista, San Diego | $259 | KIAMO Skin',
   description: 'HydraFacial in Chula Vista from KIAMO Skin in San Diego. Medical-grade extraction with a brightening booster for melanin-rich skin. $259. Book a visit.',
   h1: 'HydraFacial in Chula Vista — Extraction That Respects Melanin-Rich Skin',
   opener: 'Medical-grade extraction and hydration on a HydraFacial Syndeo, with a booster chosen for the skin. Performed by Kiki, a California licensed esthetician.',
@@ -1331,7 +1331,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'hydrafacial:encinitas': {
   service: 'hydrafacial',
   area: 'encinitas',
-  title: 'HydraFacial in Encinitas, San Diego | KIAMO Skin',
+  title: 'HydraFacial in Encinitas, San Diego | $259 | KIAMO Skin',
   description: 'HydraFacial in Encinitas from KIAMO Skin in San Diego. Medical-grade extraction and hydration for surf-exposed skin. $259. Request an appointment.',
   h1: 'HydraFacial in Encinitas — Recovery for Salt-Water Skin',
   opener: 'Medical-grade extraction and hydration on a HydraFacial Syndeo, with a booster chosen for the skin. Performed by Kiki, a California licensed esthetician.',
@@ -1400,7 +1400,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'hydrafacial:pacific-beach': {
   service: 'hydrafacial',
   area: 'pacific-beach',
-  title: 'HydraFacial for Pacific Beach Sun Damage | KIAMO Skin',
+  title: 'HydraFacial for Pacific Beach Sun Damage | $259 | KIAMO Skin',
   description: 'Pacific Beach sits inside the May Gray marine layer belt. HydraFacial at KIAMO Skin in Mission Hills reverses the UV-loaded surface layer. From $259.',
   h1: 'HydraFacial for Pacific Beach Sun Damage: Reversing May Gray UV Exposure',
   opener: 'Pacific Beach sits inside the May Gray marine layer belt, and the UV that penetrates thin cloud is the most consistent cause of new pigmentation in the clients we see from the neighborhood. HydraFacial at KIAMO Skin in Mission Hills uses enzymatic resurfacing and peptide infusion to lift the UV-loaded surface cells and replace hydration, with LED light therapy included in every session — about fifteen minutes east on I-8 from Pacific Beach.',
@@ -1545,7 +1545,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'chemical-peel:carlsbad': {
   service: 'chemical-peel',
   area: 'carlsbad',
-  title: 'Chemical Peel in Carlsbad, San Diego | KIAMO Skin',
+  title: 'Chemical Peel in Carlsbad, San Diego | $199–$299 | KIAMO Skin',
   description: 'Chemical peels in Carlsbad from KIAMO Skin in San Diego. LIRA peels for sun damage and melasma, paced across a series of treatments. From $199.',
   h1: 'Chemical Peel in Carlsbad — Pigmentation Correction, Paced for North County',
   opener: 'Professional peels selected for the skin tone in front of the practitioner, with the strength raised only as the barrier allows. Performed by Kiki, a California licensed esthetician.',
@@ -1614,7 +1614,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'chemical-peel:la-jolla': {
   service: 'chemical-peel',
   area: 'la-jolla',
-  title: 'Chemical Peel in La Jolla, San Diego | KIAMO Skin',
+  title: 'Chemical Peel in La Jolla, San Diego | $199–$299 | KIAMO Skin',
   description: 'Chemical peels in La Jolla from KIAMO Skin in San Diego. LIRA peels for sun damage and melasma in melanin-rich skin. From $199. Book a visit.',
   h1: 'Chemical Peel in La Jolla — Correcting Coastal UV Without New Marks',
   opener: 'Professional peels selected for the skin tone in front of the practitioner, with the strength raised only as the barrier allows. Performed by Kiki, a California licensed esthetician.',
@@ -1683,7 +1683,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'chemical-peel:la-mesa': {
   service: 'chemical-peel',
   area: 'la-mesa',
-  title: 'Lira Chemical Peel for La Mesa Melasma | KIAMO Skin',
+  title: 'Lira Chemical Peel for La Mesa Melasma | $199–$299 | KIAMO Skin',
   description: 'La Mesa heat is inland heat — different UV than the coast. Lira peels at KIAMO Skin in Mission Hills recalibrate melasma in melanin-rich skin. From $199.',
   h1: 'Lira Chemical Peel for La Mesa Melasma: The Inland Valley Heat Protocol',
   opener: 'Professional peels selected for the skin tone in front of the practitioner, with the strength raised only as the barrier allows. Performed by Kiki, a California licensed esthetician.',
@@ -1893,7 +1893,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'microneedling:encinitas': {
   service: 'microneedling',
   area: 'encinitas',
-  title: 'Microneedling in Encinitas, San Diego | KIAMO Skin',
+  title: 'Microneedling in Encinitas, San Diego | $475 | KIAMO Skin',
   description: 'Microneedling in Encinitas from KIAMO Skin in San Diego. Procell microchanneling for acne scars and texture, without RF heat. $475. Book a visit.',
   h1: 'Microneedling in Encinitas — Texture and Scarring, Without the Heat',
   opener: 'Controlled microchannels and a growth factor serum, with no RF heat at all. Performed by Kiki, a California licensed esthetician.',
@@ -1970,7 +1970,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'microneedling:carlsbad': {
   service: 'microneedling',
   area: 'carlsbad',
-  title: 'Microneedling in Carlsbad, San Diego | KIAMO Skin',
+  title: 'Microneedling in Carlsbad, San Diego | $475 | KIAMO Skin',
   description: 'Microneedling in Carlsbad from KIAMO Skin. Procell microchanneling for acne scars and texture, without RF heat. $475. Request an appointment.',
   h1: 'Microneedling in Carlsbad — Depth-Controlled Correction for Scarring',
   opener: 'Controlled microchannels and a growth factor serum, with no RF heat at all. Performed by Kiki, a California licensed esthetician.',
@@ -2047,7 +2047,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'microneedling:la-jolla': {
   service: 'microneedling',
   area: 'la-jolla',
-  title: 'Microneedling in La Jolla, San Diego | KIAMO Skin',
+  title: 'Microneedling in La Jolla, San Diego | $475 | KIAMO Skin',
   description: 'Microneedling in La Jolla from KIAMO Skin. Procell microchanneling for acne scars and texture, without RF heat. $475. Request an appointment.',
   h1: 'Microneedling in La Jolla — Texture Correction for Coastal Skin',
   opener: 'Controlled microchannels and a growth factor serum, with no RF heat at all. Performed by Kiki, a California licensed esthetician.',
@@ -2124,7 +2124,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'microneedling:chula-vista': {
   service: 'microneedling',
   area: 'chula-vista',
-  title: 'Microneedling in Chula Vista, San Diego | KIAMO Skin',
+  title: 'Microneedling in Chula Vista, San Diego | $475 | KIAMO Skin',
   description: 'Microneedling in Chula Vista from KIAMO Skin. Procell microchanneling for acne scars and texture in melanin-rich skin. $475. Book a visit.',
   h1: 'Microneedling in Chula Vista — Scarring Correction Without New Pigment',
   opener: 'Controlled microchannels and a growth factor serum, with no RF heat at all. Performed by Kiki, a California licensed esthetician.',
@@ -2201,7 +2201,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'microneedling:north-park': {
   service: 'microneedling',
   area: 'north-park',
-  title: 'Procell Microchanneling in North Park | KIAMO Skin',
+  title: 'Procell Microchanneling in North Park | $475 | KIAMO Skin',
   description: 'Acne scar revision in melanin-rich skin needs depth-controlled microchanneling. Procell at KIAMO Skin serves North Park. Request an appointment.',
   h1: 'Procell Microchanneling for North Park Acne Scars: Depth-Controlled Revision for All Skin Types',
   opener: 'Controlled microchannels and a growth factor serum, with no RF heat at all. Performed by Kiki, a California licensed esthetician.',
@@ -2413,7 +2413,7 @@ export const serviceAreaContent: Record<string, ServiceAreaContent> = {
   'dermaplaning:la-jolla': {
   service: 'dermaplaning',
   area: 'la-jolla',
-  title: 'Dermaplaning in La Jolla for Sun-Damaged Skin | KIAMO Skin',
+  title: 'Dermaplaning in La Jolla for Sun-Damaged Skin | $199 | KIAMO Skin',
   description: 'La Jolla skin takes direct coastal UV all year. Dermaplaning at KIAMO Skin in Mission Hills clears the surface without triggering dark marks. From $199.',
   h1: 'Dermaplaning in La Jolla: What It Can and Cannot Do to Sun-Damaged Skin',
   opener: 'Physical exfoliation that clears surface buildup, so everything layered after it works better. Performed by Kiki, a California licensed esthetician.',

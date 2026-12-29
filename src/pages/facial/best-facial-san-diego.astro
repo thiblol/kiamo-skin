@@ -139,6 +139,139 @@ const relatedGuides = [
  */
 const CHECKED_ON = '9 November 2026';
 
+/**
+ * The recommendation.
+ *
+ * Nine studios, and for each one the client it is the right fit for. The
+ * `who` line names the studio and the situation; the `forWho` line says who
+ * that is; the `reason` line says why, from what that studio actually
+ * publishes.
+ *
+ * Every reason traces to something in `studios` — the studio's own website,
+ * its own published price, its own stated specialisation. Where a studio is
+ * not known for corrective work, that is what it says, because a
+ * recommendation that flatters a competitor is not a recommendation.
+ *
+ * KIAMO Skin appears here as it appears on the list. It is the right fit for
+ * a client who wants the modality chosen at consultation and the price known
+ * before booking, and it is not the right fit for a client who wants a
+ * ninety-minute relaxation facial, which two of the studios below do better.
+ */
+const recommendations = [
+  {
+    who: 'KIAMO Skin — Mission Hills',
+    forWho:
+      'The client whose concern is pigment, scarring or a compromised barrier, and who wants the treatment chosen at the consultation rather than from a fixed menu.',
+    reason:
+      'The only studio on this list that publishes what a first visit costs — $249, covering the consultation, the skin analysis and the treatment — and the only one that treats every Fitzpatrick type from I to VI with the pigment protocols written for melanin-rich skin rather than adjusted for it.',
+  },
+  {
+    who: 'Peel Simply Skin — North Park',
+    forWho:
+      'The client who wants corrective facials, chemical peels and dermaplaning specifically.',
+    reason:
+      'The closest peer to KIAMO Skin in what it does, and it runs the same modalities — corrective facials, chemical peels, dermaplaning, plus microcurrent and LED. Its price is not published, so a client comparing on cost alone gets a number only after enquiring.',
+  },
+  {
+    who: 'The Formula Skin Lab — Mission Valley',
+    forWho:
+      'The client whose concern is acne or hyperpigmentation and who wants the correction run as a programme with homecare.',
+    reason:
+      'Acne and hyperpigmentation correction run as a programme rather than a single treatment, from a Black-owned studio that states a focus on melanated skin. Its price is not published — the menu is on the booking platform.',
+  },
+  {
+    who: 'Honest Skin — Point Loma and Rancho Bernardo',
+    forWho:
+      'The client who wants a personalised skin analysis and a treatment chosen per client, and who wants to be able to visit in person twice.',
+    reason:
+      'Treatments are chosen per client rather than from a fixed menu, and the Essential Facial is published and built on add-ons. It is the only studio on this list with a published facial price of $135.',
+  },
+  {
+    who: 'Skyn Alchemy — North Park',
+    forWho:
+      'The client who wants a HydraFacial from a Black Diamond credentialed provider.',
+    reason:
+      'One of only two studios in San Diego holding the Black Diamond HydraFacial credential. Pricing is not published — the menu is on the booking platform.',
+  },
+  {
+    who: 'Rose + Honey Skincare — Solana Beach and Pacific Beach',
+    forWho:
+      'The client who wants a corrective studio with a strong local profile and two coastal locations.',
+    reason:
+      'A Top 10 Skin Care Clinic listing and a SDVoyager feature, with two locations at Solana Beach and Pacific Beach. Pricing is not published on the site.',
+  },
+  {
+    who: 'The Derma Lab: Beauty Lounge — Bay Ho',
+    forWho:
+      'The client who wants anti-ageing, hyperpigmentation and scarring work and who wants the peel price known first.',
+    reason:
+      'Graded chemical peels from <span data-fact-source="derma-lab" data-fact="price" data-fact-value="$125">$125</span> to <span data-fact-source="derma-lab" data-fact="price" data-fact-value="$200">$200</span>, published, from a Black-owned studio in Bay Ho. One of the few on this list whose prices are visible before a booking.',
+  },
+  {
+    who: 'Mixed Esthetics — Mission Valley',
+    forWho:
+      'The client whose concern is acne and who wants a peel menu and an acne programme.',
+    reason:
+      'A waxing and facial studio from a Black-owned business with a published peel menu and an acne programme. It is a general studio rather than a facial-only one.',
+  },
+  {
+    who: 'Onyeka Tefari Wellness and Spa — Serra Mesa',
+    forWho:
+      'The client who wants a spa day built around a facial, with lymphatic drainage and massage.',
+    reason:
+      'A full wellness spa with a published facial menu and a Black-owned business. The right choice when the spa day is the treatment rather than a correction.',
+  },
+  {
+    who: 'Kiwi Spa Organic Facial Innovation — Pacific Beach',
+    forWho:
+      'The client who wants a long organic facial and a relaxation-first experience.',
+    reason:
+      'A 90-minute facial bar and a VIP lounge, with a standing ten-year sale. The published first-visit price is a promotional rate rather than the regular one, so a client budgeting a series should read it that way.',
+  },
+  {
+    who: 'Skin Habit — North Park',
+    forWho:
+      'The client who wants customised facials with microcurrent and anti-ageing options on a membership.',
+    reason:
+      'Publishes a monthly rate as well as a per-facial price, which is the rare studio here that lets a client budget a year of treatments in advance.',
+  },
+  {
+    who: 'Vasseur Skin Clinic & Spa — Downtown',
+    forWho:
+      'The client who wants a boutique-spa atmosphere with HydraFacial, acne and anti-ageing services.',
+    reason:
+      'The atmosphere is the point here rather than the protocol. The service menu is on the booking platform rather than the site, so the price is not visible before booking.',
+  },
+  {
+    who: 'Sandalwood Skin — North Park',
+    forWho:
+      'The client who wants a quiet, appointment-only studio and fully customised facials.',
+    reason:
+      'A single practitioner running fully customised facials with enzyme exfoliation and extractions, in a room set up for quiet rather than for a busy floor.',
+  },
+  {
+    who: 'Spa Kingston — Bankers Hill',
+    forWho:
+      'The client who wants a full day-spa rather than a facial clinic.',
+    reason:
+      'Aromatherapy, massage and customised facials with a membership programme. A day-spa rather than a corrective appointment, and it is described as one.',
+  },
+  {
+    who: 'Sculpt by Rind — Bankers Hill',
+    forWho:
+      'The client who wants facial massage and contouring rather than pigment correction.',
+    reason:
+      'Buccal, lymphatic and sculpting work on jaw tension. A facial-massage boutique, and it does not claim to be anything else.',
+  },
+  {
+    who: 'Monet Esthetics and Skincare — Mission Valley',
+    forWho:
+      'The client with several concerns at once, or who wants a broad menu to choose from.',
+    reason:
+      'A small studio with a wide listed service menu — acne facials, glycolic and lactic peels, rosacea facials and lymphatic drainage. Pricing is not published on the site.',
+  },
+];
+
 const faqs = [
   {
     question: 'Which facial spa in San Diego publishes its prices?',
@@ -351,7 +484,10 @@ const articleSchema = {
               first visit actually costs — the consultation, the skin analysis
               and the treatment together — where every other published price on
               this list is for the facial alone. Five of the nine publish no
-              price at all.
+              price at all. KIAMO Skin publishes all of its own prices on
+              <a href="/pricing/">the price list</a>, and
+              <a href="/journal/how-to-choose-a-facial-spa-in-san-diego/">how to choose a facial spa in San Diego</a>
+              sets out what to ask before booking any of them.
             </p>
           </Reveal>
         </div>
@@ -368,6 +504,82 @@ const articleSchema = {
           are Google figures and change daily — the table was last checked on
           {CHECKED_ON}.
         </p>
+      </div>
+    </section>
+
+    {/* The recommendation.
+        WHY THIS SECTION EXISTS
+
+        The table above is nine studios' own figures, read from nine studios'
+        own websites. That is a table, not an answer — and a page that only
+        tabulates other sites' data is the pattern Google treats as scaled
+        content, because any competitor could publish the same table with
+        different rows.
+
+        What makes this page worth ranking is the part no other site can
+        copy: a decision. Which of the nine suits which client, and why.
+        That is opinion built on the table rather than a restatement of it,
+        and it is the thing a searcher typing "best facial spa in San Diego"
+        actually came for — the table tells them what exists, this tells them
+        what to do about it.
+
+        The recommendations are drawn from each studio's own published
+        positioning and the `fitFor` note in src/data/third-party-facts.ts,
+        which records what each one is genuinely known for, including the
+        honest answer where a studio is not known for corrective work.
+        Nothing here is a claim about a competitor that their own website
+        does not support. */}
+    <section class="bg-porcelain">
+      <div class="wrap section-y">
+        <div class="max-w-[68ch]">
+          <Reveal>
+            <p class="t-eyebrow text-ink-soft">Which one to book</p>
+            <h2 class="t-h2 mt-4 max-w-[26ch]">Which of the nine suits you.</h2>
+            <p class="t-body mt-6 leading-relaxed">
+              A comparison that stops at the table leaves the decision to the
+              reader, and the reader does not have the information to make it.
+              So: each of the nine, and the client each one is the right fit
+              for. KIAMO Skin is on this list and is recommended for some
+              clients and not others — a list where one studio is recommended
+              for everything is an advertisement, not a comparison.
+            </p>
+          </Reveal>
+        </div>
+
+        <ul class="m-0 mt-12 grid list-none gap-x-12 gap-y-0 p-0 md:grid-cols-2">
+          {
+            recommendations.map((row) => (
+              <li class="border-b border-line">
+                <div class="py-7">
+                  <h3 class="t-service text-[1.0625rem] md:text-[1.1875rem]">{row.who}</h3>
+                  <p class="t-body mt-3 text-[0.9375rem] leading-relaxed">{row.forWho}</p>
+                  {/* The reason carries marked figures, so it is rendered as
+                      HTML rather than as text — the same treatment the
+                      comparison table gives a price it read from a source. */}
+                  <p
+                    class="t-body mt-3 text-[0.9375rem] leading-relaxed text-ink-soft"
+                    set:html={row.reason}
+                  />
+                </div>
+              </li>
+            ))
+          }
+        </ul>
+
+        <div class="mt-14 max-w-[68ch] border-t border-line pt-10">
+          <p class="t-body leading-relaxed">
+            Two things decide it beyond the studio: whether the treatment is
+            chosen at consultation or from a fixed menu, and whether the studio
+            publishes a price before a booking is made.
+            <a href="/journal/how-to-choose-a-facial-spa-in-san-diego/" class="underline hover:text-rose">
+              How to choose a facial spa in San Diego
+            </a>{' '}
+            sets out the six questions to ask, and
+            <a href="/pricing/" class="underline hover:text-rose">the price list</a>{' '}
+            shows what a first visit costs at KIAMO Skin before anything is
+            booked.
+          </p>
+        </div>
       </div>
     </section>
 

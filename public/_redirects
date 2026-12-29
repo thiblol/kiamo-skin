@@ -95,8 +95,6 @@
 # matches the exact path it names and the site serves the slashed form.
 /booking /book/ 301
 /booking/ /book/ 301
-/pricing /services/ 301
-/pricing/ /services/ 301
 /faq /journal/ 301
 /faq/ /journal/ 301
 /blog /journal/ 301
@@ -113,3 +111,17 @@
 /san-diego/ /service-areas/ 301
 /area /service-areas/ 301
 /area/ /service-areas/ 301
+
+# Two URLs the 2026-12-29 Search Console indexing report found returning 404.
+#
+# /service-areas/mission-hills/ was a live page with 397 impressions in the
+# 90-day window, so the 404 was costing impressions every week. Mission Hills
+# is where the studio is and it sits inside San Diego, so the San Diego hub
+# takes it. The unhyphenated /service-areas/missionhills/ rule above already
+# retired the same page; this is the hyphenated spelling of it.
+#
+# /journal/best-facial-san-diego/ was the comparison page's URL before it
+# moved under /facial/. The comparison page is the largest single source of
+# impressions on the site, so the old URL keeps pointing at it.
+/service-areas/mission-hills/ /service-areas/san-diego/ 301
+/journal/best-facial-san-diego/ /facial/best-facial-san-diego/ 301

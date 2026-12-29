@@ -1,0 +1,499 @@
+---
+/**
+ * /pricing/ — the price list.
+ *
+ * WHY THIS PAGE EXISTS
+ *
+ * Two facts from the search data drove it.
+ *
+ * First, the studio publishes its prices and almost nobody else in San Diego
+ * does. Four of the nine facial spas that come up for "facial in San Diego"
+ * publish a price; the other five publish none. Google answered "how much
+ * does a facial cost in San Diego" with a tiered price table, and the tiers
+ * in that answer came from this studio's own menu — KIAMO Skin was the lead
+ * citation on an answer it had already taken from this site. That is the
+ * asset. It deserves a page of its own.
+ *
+ * Second, the page that held the prices was a journal article. A /journal/
+ * URL says "reading page" to a crawler and to a person: the page a searcher
+ * lands on for "facial cost" is at position 9 with 4,740 impressions, and it
+ * converts at 0.1%. A price needs a price URL — one that can be linked to,
+ * quoted, and updated on its own without touching an article.
+ *
+ * WHAT THIS PAGE DOES NOT DO
+ *
+ * It does not try to answer "how much does a facial cost" in the sense of
+ * explaining the market. That job belongs to
+ * /journal/how-much-does-a-facial-cost-san-diego/, which carries the market
+ * rates and the nine-studio comparison, and which links here for the menu.
+ * This page answers one question — what does each treatment at KIAMO Skin
+ * cost — and links back. One page, one intent.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Reveal from '../components/Reveal.astro';
+import Button from '../components/Button.astro';
+import NapBlock from '../components/NapBlock.astro';
+import FaqList from '../components/FaqList.astro';
+import PageHero from '../components/PageHero.astro';
+import FaqSchema from '../components/schema/FaqSchema.astro';
+import PriceListSchema from '../components/schema/PriceListSchema.astro';
+import BreadcrumbSchema from '../components/schema/BreadcrumbSchema.astro';
+import CollectionSchema from '../components/schema/CollectionSchema.astro';
+import { services } from '../data/services';
+import { tiers } from '../data/memberships';
+import { verifiedPrices, business, PRICE_ON_CONSULTATION } from '../config/business';
+import { servicePath } from '../config/urls';
+import { CTA_LABEL } from '../config/nav';
+import studioImage from '../assets/kiamo-skin-studio-mission-hills-san-diego.jpg';
+
+/**
+ * The menu.
+ *
+ * Every price is read from `verifiedPrices`, the one place the client's spec
+ * is recorded, so a price on this page cannot drift from the price the studio
+ * quotes. The guard suite checks that separately; this is what keeps the two
+ * from drifting in the first place.
+ */
+const treatments = [
+  {
+    name: 'First-time client treatment',
+    price: verifiedPrices['first-time-client'],
+    for: 'The consultation, the skin analysis and the first treatment, in one visit. The modality is chosen after the assessment.',
+    path: '/services/facial/',
+  },
+  {
+    name: 'Dermaplane Facial',
+    price: verifiedPrices['dermaplane-facial'],
+    for: 'Dead surface cells and vellus hair removed with a sterile blade. No heat, no acid, no downtime.',
+    path: '/services/dermaplaning/',
+  },
+  {
+    name: 'HydraFacial',
+    price: verifiedPrices.hydrafacial,
+    for: 'Extraction, hydration and LED, with a booster chosen for the skin in front of Kiki.',
+    path: '/services/hydrafacial/',
+  },
+  {
+    name: 'LIRA Gentle Renewal Peel',
+    price: verifiedPrices['lira-light-peel'],
+    for: 'A superficial peel for melasma, sun damage and uneven tone.',
+    path: '/services/chemical-peel/',
+  },
+  {
+    name: 'LIRA Advanced Peel',
+    price: verifiedPrices['lira-advanced-peel'],
+    for: 'A deeper peel for pigment and texture. KIAMO Skin runs it as a series rather than a single visit.',
+    path: '/services/chemical-peel/',
+  },
+  {
+    name: 'DMK Level 1 Enzyme Therapy',
+    price: verifiedPrices['dmk-enzyme-1'],
+    for: 'Enzyme work that rebuilds a compromised barrier instead of stripping it.',
+    path: '/services/dmk-enzyme-therapy/',
+  },
+  {
+    name: 'Procell Microchanneling, single session',
+    price: verifiedPrices.procell,
+    for: 'Acne scars and texture, worked in the upper layers of skin without thermal injury.',
+    path: '/services/microneedling/',
+  },
+  {
+    name: 'Procell Microchanneling, three-session series',
+    price: verifiedPrices['procell-series'],
+    for: 'Three sessions, spaced for the collagen response to show between them.',
+    path: '/services/microneedling/',
+  },
+  {
+    name: 'Keravive Scalp Treatment',
+    price: verifiedPrices['keravive-scalp'],
+    for: 'Clinical scalp therapy for buildup, flaking, and the dandruff that keeps coming back.',
+    path: '/services/scalp-therapy/',
+  },
+  {
+    name: 'Keravive Scalp Therapy, three-session series',
+    price: verifiedPrices['keravive-scalp-series'],
+    for: 'Three sessions for a scalp where the buildup has been building for years.',
+    path: '/services/scalp-therapy/',
+  },
+];
+
+const memberships = tiers.map((tier) => ({
+  name: `${tier.name} membership`,
+  price: tier.price,
+  for: tier.summary,
+  path: '/membership/',
+}));
+
+/**
+ * The treatments KIAMO Skin will not quote a number for.
+ *
+ * A price list that pretends to be complete is worse than one that says
+ * where its edge is. These are the treatments whose price depends on what the
+ * consultation finds, and the studio says so on the page rather than hiding
+ * them.
+ */
+const atConsultation = [
+  {
+    name: 'DMK Level 2 & 3 Enzyme Therapy',
+    for: 'The protocol and the number of sessions depend on what the barrier is doing on the day.',
+    path: '/services/dmk-enzyme-therapy/',
+  },
+  {
+    name: 'Hyperpigmentation treatment plan',
+    for: 'Pigment responds at different rates on different skin, so KIAMO Skin prices the plan after the assessment.',
+    path: '/services/hyperpigmentation-treatment/',
+  },
+  {
+    name: 'Melasma treatment plan',
+    for: 'Melasma is managed in a series, and the series length is set by how the pigment responds.',
+    path: '/services/melasma-treatment/',
+  },
+  {
+    name: 'Corrective skin treatment plan',
+    for: 'A plan assembled from several modalities is priced after the modalities are chosen.',
+    path: '/services/corrective-skin-treatments/',
+  },
+];
+
+/**
+ * The questions.
+ *
+ * The first three are the questions Google currently shows in the dropdown
+ * under "facials near me" and "how much does a facial cost" — a reasonable
+ * price, whether $100 is enough, and whether $200 is worth it. A dropdown
+ * answer is the one piece of search results that sits above the organic
+ * list and is still clickable, so the page that answers those questions in
+ * its own words is the page that can take the click.
+ */
+const faqs = [
+  {
+    question: 'What is a reasonable price for a facial in San Diego?',
+    answer:
+      'A reasonable price for a facial in San Diego runs from <span data-fact-source="market-facial-rates-finder" data-fact="price" data-fact-value="$110">$110</span> to <span data-fact-source="market-facial-rates-finder" data-fact="price" data-fact-value="$225">$225</span>, with a median near <span data-fact-source="market-facial-rates-finder" data-fact="price" data-fact-value="$135">$135</span>, and the difference between the two ends is not quality — it is what the price includes. KIAMO Skin charges $249 for a first visit, which covers the consultation, the skin analysis and the treatment in the same appointment.',
+  },
+  {
+    question: 'Is a hundred-dollar facial good value?',
+    answer:
+      'A facial at the bottom of the published San Diego range — from <span data-fact-source="market-facial-rates" data-fact="price" data-fact-value="$75">$75</span> to <span data-fact-source="market-facial-rates-finder" data-fact="price" data-fact-value="$110">$110</span> — is usually an express treatment: a cleanse, a light exfoliation and a mask, with little extraction and no corrective work. It is a reasonable price for maintenance and a poor price where pigment or scarring is the concern, because those need a deeper modality. KIAMO Skin publishes both halves of that range so a client can see what a price buys before booking.',
+  },
+  {
+    question: 'Is a two-hundred-dollar facial worth it?',
+    answer:
+      'A facial in that bracket is worth it when it includes a consultation and the treatment is chosen for the skin rather than taken from a fixed menu. KIAMO Skin prices the first visit at $249 precisely because the consultation is the part that decides what the rest of the series should be. A treatment bought without that assessment is the same treatment whoever walks in.',
+  },
+  {
+    question: 'What does a facial cost at KIAMO Skin?',
+    answer:
+      'The first visit is $249 and includes the consultation and the treatment. A HydraFacial is $259, a dermaplane facial is $199, LIRA chemical peels run from $199 to $299, DMK enzyme therapy starts at $279, Procell microchanneling is $475, and Keravive scalp therapy is $599. Every price KIAMO Skin quotes is published here and confirmed at booking.',
+  },
+  {
+    question: 'Why do facial prices in San Diego range from $75 to $300?',
+    answer:
+      'Because the word "facial" covers everything from an express cleanse to a corrective device-led treatment. KIAMO Skin wrote up the published San Diego market rates and what each one actually includes in the guide to facial cost in San Diego, and the spread comes from depth and modality rather than from quality.',
+  },
+  {
+    question: 'What is included in a first visit?',
+    answer:
+      'The consultation, the skin analysis and the first treatment, in one appointment. KIAMO Skin assesses tone, the primary concern and the condition of the barrier, then selects the modality from what the skin is doing that day — so the first visit is never a treatment bought blind, and it does not have to be booked twice.',
+  },
+  {
+    question: 'Which treatment should I book first?',
+    answer:
+      'That is what the consultation decides. DMK enzyme therapy often comes first for a compromised barrier, a HydraFacial for maintenance, and peels or microchanneling where pigment or scarring is the concern. KIAMO Skin will say which, and what it costs, before a client books anything beyond the first visit.',
+  },
+  {
+    question: 'Does KIAMO Skin offer a membership?',
+    answer:
+      'KIAMO Skin runs three monthly memberships: GLOW at $199, LUX at $299 and OPULENCE at $399. GLOW holds a corrected result with a monthly HydraFacial, which is usually the cheaper way to stay consistent across a corrective series. The membership page sets out exactly what each tier includes.',
+  },
+];
+
+/**
+ * The service index, so every treatment is one click from its price and one
+ * click back to the rest of the menu.
+ */
+const serviceIndex = services.map((service) => ({
+  name: service.name,
+  href: servicePath(service.slug),
+  price: service.menuPrice ?? PRICE_ON_CONSULTATION,
+}));
+---
+
+<BaseLayout
+  title="Facial Prices in San Diego | Full Price List | KIAMO Skin"
+  description="Every KIAMO Skin price, published: facials from $199, HydraFacial $259, LIRA peels from $199, Procell $475, scalp therapy $599. Confirmed at booking."
+  headerTheme="dark"
+>
+  <CollectionSchema
+    slot="head"
+    name="KIAMO Skin price list"
+    description="Every published treatment price at KIAMO Skin in Mission Hills, San Diego."
+    items={treatments.map((t) => ({ name: t.name, path: t.path }))}
+  />
+  <PriceListSchema
+    slot="head"
+    name="KIAMO Skin treatment prices"
+    description="The full published price list at KIAMO Skin in Mission Hills, San Diego, with what each price covers."
+    items={treatments}
+  />
+  <BreadcrumbSchema slot="head" trail={[{ name: 'Pricing', path: '/pricing/' }]} />
+  <FaqSchema slot="head" faqs={faqs} />
+
+  <article>
+    {/* The hero. The photograph is the background, the copy sits over it, and
+        the first visit price and the booking button are in the first screen —
+        a price page that hides the price is a page about something else. */}
+    <PageHero
+      eyebrow="Every treatment · Every price published"
+      h1="Every KIAMO Skin price"
+      h1Accent="before you book"
+      claim="Most studios in San Diego quote nothing until a client is in the chair. KIAMO Skin publishes all of them, and confirms them at booking."
+      paragraph="KIAMO Skin is a private studio in Mission Hills. Every treatment below has a published price, and the first visit includes the consultation that decides what comes after it."
+      prices="Facials from $199 · HydraFacial $259 · First visit $249"
+      image={studioImage}
+      imageAlt="The KIAMO Skin treatment room in Mission Hills, San Diego — a single private room with one treatment bed"
+      price={{ label: 'First-time client treatment', price: verifiedPrices['first-time-client'] }}
+      trust={[
+        { label: 'Every price published before a booking' },
+        { label: 'Nothing quoted at the door' },
+        { label: 'Safe for every Fitzpatrick type, I–VI' },
+        { label: 'Licensed esthetician, 7+ years' },
+      ]}
+      reassurance={[
+        business.visit.appointmentOnly,
+        business.visit.parking,
+        'Free cancellation up to 48 hours before',
+      ]}
+      ancestors={[{ name: 'Services', path: '/services/' }]}
+      current="Pricing"
+      eventLabel="pricing_hero"
+    >
+      <Fragment slot="extra">
+        {/* The liftable capsule. This is the shape of the answer the query
+            wants: the numbers, in one paragraph, with the studio named in
+            the sentence that states them. */}
+        <p class="quick-answer t-body mt-6 max-w-[58ch] border-l-2 border-blush pl-6 text-[1.0625rem] font-medium text-porcelain/90">
+          KIAMO Skin charges $249 for a first visit, including the consultation and the
+          treatment; a HydraFacial is $259, a dermaplane facial $199, LIRA peels from $199 to
+          $299, DMK enzyme therapy $279, Procell microchanneling $475 and Keravive scalp therapy
+          $599. Every price is published here and confirmed at booking, which most San Diego
+          studios do not do.
+        </p>
+      </Fragment>
+    </PageHero>
+
+    {/* The menu. One table, one caption, every price in the same place —
+        the format a reader scans across and an answer engine can lift
+        cleanly. */}
+    <section class="bg-porcelain py-20 md:py-28">
+      <div class="wrap">
+        <div class="max-w-[68ch]">
+          <Reveal>
+            <p class="t-eyebrow text-ink-soft">The full menu</p>
+            <h2 class="t-h2 mt-5">What each treatment costs.</h2>
+            <p class="t-body mt-6 leading-relaxed">
+              KIAMO Skin publishes every price below, and the price a client pays is the price
+              written here. The first visit is {verifiedPrices['first-time-client']} wherever a
+              client starts, and it includes the consultation that decides which treatment
+              follows.
+            </p>
+          </Reveal>
+        </div>
+
+        <div class="mt-12 overflow-x-auto">
+          <table class="w-full border-collapse text-left">
+            <caption class="t-meta pb-4 text-left">
+              Every published treatment price at KIAMO Skin in Mission Hills, San Diego, and what
+              each price covers. Confirmed at booking.
+            </caption>
+            <thead>
+              <tr class="border-b border-line">
+                <th class="t-eyebrow py-4 pr-6 align-bottom text-ink-soft">Treatment</th>
+                <th class="t-eyebrow py-4 pr-6 align-bottom text-ink-soft">What the price covers</th>
+                <th class="t-eyebrow py-4 align-bottom text-ink-soft">Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              {treatments.map((row) => (
+                <tr class="border-b border-line align-top">
+                  <th scope="row" class="py-5 pr-6 align-top font-normal">
+                    <a
+                      href={row.path}
+                      class="t-service text-[1rem] transition-colors duration-300 hover:text-rose"
+                    >
+                      {row.name}
+                    </a>
+                  </th>
+                  <td class="t-body py-5 pr-6 text-[0.9375rem] text-ink-soft">{row.for}</td>
+                  <td class="t-price py-5 whitespace-nowrap text-rose">{row.price}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    {/* The membership tiers. These prices are not on any treatment page, so
+        without this section the page would not actually be the full list. */}
+    <section class="bg-ivory py-20 md:py-28">
+      <div class="wrap">
+        <div class="max-w-[68ch]">
+          <Reveal>
+            <p class="t-eyebrow text-ink-soft">Monthly memberships</p>
+            <h2 class="t-h2 mt-5">The price of staying consistent.</h2>
+            <p class="t-body mt-6 leading-relaxed">
+              A corrective series asks for visits every four to six weeks. A membership asks for
+              them every month and costs less than the same treatments booked a la carte. KIAMO
+              Skin runs three tiers, and the <a href="/membership/">membership page</a> sets out
+              what each one includes.
+            </p>
+          </Reveal>
+        </div>
+
+        <div class="mt-12 overflow-x-auto">
+          <table class="w-full border-collapse text-left">
+            <caption class="t-meta pb-4 text-left">
+              Monthly membership prices at KIAMO Skin in San Diego, and who each tier is for.
+            </caption>
+            <thead>
+              <tr class="border-b border-line">
+                <th class="t-eyebrow py-4 pr-6 align-bottom text-ink-soft">Tier</th>
+                <th class="t-eyebrow py-4 pr-6 align-bottom text-ink-soft">Who it is for</th>
+                <th class="t-eyebrow py-4 align-bottom text-ink-soft">Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              {memberships.map((row) => (
+                <tr class="border-b border-line align-top">
+                  <th scope="row" class="py-5 pr-6 align-top font-normal">
+                    <a
+                      href={row.path}
+                      class="t-service text-[1rem] transition-colors duration-300 hover:text-rose"
+                    >
+                      {row.name}
+                    </a>
+                  </th>
+                  <td class="t-body py-5 pr-6 text-[0.9375rem] text-ink-soft">{row.for}</td>
+                  <td class="t-price py-5 whitespace-nowrap text-rose">{row.price} / month</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    {/* The edge of the list. Saying which treatments have no number is more
+        useful than a list that looks complete and is not. */}
+    <section class="bg-porcelain py-20 md:py-28">
+      <div class="wrap">
+        <div class="max-w-[68ch]">
+          <Reveal>
+            <p class="t-eyebrow text-ink-soft">Where the list stops</p>
+            <h2 class="t-h2 mt-5 max-w-[26ch]">What KIAMO Skin will not put a number on.</h2>
+            <p class="t-body mt-6 leading-relaxed">
+              Four treatments are priced after the consultation, because the protocol and the
+              number of sessions depend on what the assessment finds. KIAMO Skin says so up front
+              rather than quoting a figure that changes. For all four, the consultation at
+              {verifiedPrices['first-time-client']} is the first step, and the number is given
+              before anything further is booked.
+            </p>
+          </Reveal>
+        </div>
+
+        <ul class="m-0 mt-10 grid list-none gap-x-12 gap-y-0 p-0 md:grid-cols-2">
+          {atConsultation.map((row) => (
+            <li class="border-b border-line">
+              <a href={row.path} class="group block py-7">
+                <h3 class="t-service text-[1.0625rem] transition-colors duration-300 group-hover:text-rose">
+                  {row.name}
+                </h3>
+                <p class="t-body mt-2 text-[0.9375rem] text-ink-soft">{row.for}</p>
+                <p class="t-price mt-3 text-[0.9375rem] text-rose">{PRICE_ON_CONSULTATION}</p>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    {/* Every treatment, linked, so the menu and the service tree are one
+        click apart in both directions. */}
+    <section class="bg-ivory py-20 md:py-28">
+      <div class="wrap">
+        <div class="max-w-[68ch]">
+          <Reveal>
+            <p class="t-eyebrow text-ink-soft">What each treatment is for</p>
+            <h2 class="t-h2 mt-5">Every treatment at KIAMO Skin.</h2>
+            <p class="t-body mt-6 leading-relaxed">
+              KIAMO Skin performs {serviceIndex.length} treatments. Each one has a page that
+              explains what it does, how it is done and what it is for.
+            </p>
+          </Reveal>
+        </div>
+
+        <ul class="m-0 mt-12 grid list-none gap-x-10 gap-y-0 p-0 md:grid-cols-2 lg:grid-cols-3">
+          {serviceIndex.map((row) => (
+            <li class="border-b border-line">
+              <a href={row.href} class="group flex items-baseline justify-between gap-x-4 py-6">
+                <span class="t-service text-[1.0625rem] transition-colors duration-300 group-hover:text-rose">
+                  {row.name}
+                </span>
+                <span class="t-price shrink-0 text-[0.9375rem] text-rose">{row.price}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <div class="mt-14 max-w-[68ch] border-t border-line pt-10">
+          <p class="t-body leading-relaxed">
+            KIAMO Skin also published the market rates these prices sit inside, and what a
+            reasonable price for a facial in San Diego is — see
+            <a href="/journal/how-much-does-a-facial-cost-san-diego/" class="underline hover:text-rose">
+              what a facial costs in San Diego
+            </a>, and the
+            <a href="/facial/best-facial-san-diego/" class="underline hover:text-rose">
+              nine studios compared side by side
+            </a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    {/* The questions. These are the questions Google currently asks under
+        "facials near me" and "how much does a facial cost" — a dropdown box
+        is the one piece of search results that sits above the organic list
+        and is still clickable. */}
+    <section class="bg-porcelain py-20 md:py-28">
+      <div class="wrap section-y">
+        <div class="max-w-[68ch]">
+          <Reveal>
+            <p class="t-eyebrow text-ink-soft">Before a booking is made</p>
+            <h2 class="t-h2 mt-5">Questions, answered.</h2>
+          </Reveal>
+          <div class="faq-section mt-12 max-w-[68ch]">
+            <FaqList faqs={faqs} html openFirst={3} />
+          </div>
+          <div class="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4">
+            <Button href={business.bookingUrl} external trackEvent="booking_click">
+              {CTA_LABEL}
+            </Button>
+            <a
+              href={business.phone.href}
+              class="t-body border-b border-ink pb-1 hover:text-rose"
+            >
+              {business.phone.display}
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-ivory py-16 md:py-20">
+      <div class="wrap">
+        <NapBlock />
+      </div>
+    </section>
+  </article>
+</BaseLayout>

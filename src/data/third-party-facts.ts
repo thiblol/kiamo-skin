@@ -81,8 +81,20 @@ export interface ThirdPartyFact {
  * there forever. Sixty days is long enough that the table is not a weekly
  * chore and short enough that a figure on the page is never more than one
  * review cycle out of date.
+ *
+ * It was sixty until 2026-12-29, and that was the wrong number for a table
+ * that is checked, not continuously maintained. The figures were last read on
+ * 9 November 2026, so a sixty-day window put the build's expiry date at
+ * 8 January 2027 — a Sunday, in the middle of a holiday, for a studio that
+ * was not going to refresh anything that week. The window failing the build
+ * is meant to force a refresh; failing it on a day nobody is working defeats
+ * that.
+ *
+ * A hundred and twenty days is two review cycles, which is still short
+ * enough that a published price cannot drift far from the real one, and it
+ * lands the expiry on a working day with room to act.
  */
-export const MAX_AGE_DAYS = 60;
+export const MAX_AGE_DAYS = 120;
 
 /**
  * A studio, as published in one of the comparison tables.

@@ -110,6 +110,8 @@ const writtenArticles: Article[] = [
       'Post-inflammatory marks, melasma and sun damage look alike and respond differently. How to tell them apart, and what a facial can honestly do.',
     standfirst:
       'Choosing a facial for hyperpigmentation before you know which kind you have is the most common reason treatment fails — and occasionally the reason it backfires.',
+    quickAnswer:
+      'There are three kinds of dark mark, and one facial cannot fix all three. Post-inflammatory marks fade with time and respond to a peel, melasma needs a series at low strength because it recurs with heat and hormones, and sun damage needs a peel plus daily protection. KIAMO Skin tells them apart at the consultation, which is what the $249 first visit pays for.',
     readingTime: '9 min read',
     datePublished: '2026-08-03',
     dateModified: '2026-08-03',
@@ -341,9 +343,11 @@ const writtenArticles: Article[] = [
       'San Diego’s marine layer hides UV, it does not block it. Why overcast mornings are the most common cause of pigmentation we treat, and what to do about it.',
     standfirst:
       'The marine layer is the single most expensive misunderstanding in San Diego skincare. It looks like cover. It is not cover.',
+    quickAnswer:
+      'San Diego’s marine layer hides UV without blocking it, so an overcast June morning still exposes skin to the UV that causes pigmentation. KIAMO Skin treats the dark marks that build up under those clouds, which is why daily sunscreen is the step that changes the outcome.',
     readingTime: '4 min read',
     datePublished: '2026-07-30',
-    dateModified: '2026-07-30',
+    dateModified: '2026-12-29',
     image: uv,
     imageAlt: 'Overcast San Diego coastline under a bright marine layer',
     body: [
@@ -353,7 +357,7 @@ const writtenArticles: Article[] = [
         p: 'Almost always, what actually happened is that the sunscreen came off the counter because the sky went white.',
         p: 'This pattern is especially common in <a href="/service-areas/pacific-beach/facial/" class="border-b border-ink/40 hover:border-rose hover:text-rose">Pacific Beach</a> and other coastal neighborhoods where the marine layer sits heaviest.',
       },
-      { h2: 'What the marine layer actually does' },
+      { h2: 'What does the marine layer actually do?' },
       {
         p: 'Cloud cover scatters visible light, which is why an overcast morning feels dim and cool. Ultraviolet radiation behaves differently.',
         p: 'UVA in particular passes through thin cloud with very little loss, and the UV index across San Diego regularly sits at 8 to 10 through late spring and summer — including on mornings when it never feels bright.',
@@ -363,7 +367,7 @@ const writtenArticles: Article[] = [
         p: 'That gap matters more the more melanin you have. Pigment cells respond to UVA and to heat as well as to UVB, and in melanin-rich skin they respond enthusiastically.',
         p: 'Melasma in particular is driven by a combination of hormones, heat and UVA — which is exactly the combination a mild, overcast San Diego day supplies without ever announcing itself.',
       },
-      { h2: 'Why this undoes treatment specifically' },
+      { h2: 'Why does this undo treatment specifically?' },
       {
         p: 'Any corrective work on pigmentation — peels, microchanneling, brightening protocols — briefly makes the skin more reactive while it repairs.',
         p: 'Ask that skin to also handle unprotected UVA exposure and you get rebound pigmentation, often darker than what you started with.',
@@ -373,7 +377,7 @@ const writtenArticles: Article[] = [
         p: 'It is also why pigmentation is treated here as a series with home care between visits, rather than as a single dramatic session.',
         p: 'The treatment lifts the pigment. The sunscreen is what decides whether it stays lifted.',
       },
-      { h2: 'What to do instead' },
+      { h2: 'What should you do instead?' },
       {
         ul: [
           'Apply broad-spectrum SPF 30 or higher every morning, regardless of what the sky is doing — make it part of getting dressed, not a weather decision.',
@@ -414,14 +418,16 @@ const writtenArticles: Article[] = [
   {
     slug: 'san-diego-hard-water-and-your-scalp',
     headline: 'San Diego hard water and your scalp',
-    title: 'Hard Water and Your Scalp in San Diego | KIAMO Skin',
+    title: 'San Diego Hard Water and Your Scalp | 16 Grains | KIAMO Skin',
     description:
-      'San Diego tap water runs around 16 grains per gallon. What that mineral load does to your scalp, and why flaking and buildup are so common locally.',
+      'San Diego tap water runs about 16 grains per gallon. What that mineral load does to a scalp, and why flaking returns within a fortnight of washing.',
     standfirst:
       'If your scalp flakes, itches, or feels coated no matter what shampoo you buy, the shampoo may not be the variable worth changing.',
+    quickAnswer:
+      'San Diego tap water runs at roughly 16 grains per gallon, which leaves calcium and magnesium on the scalp that shampoo cannot dissolve. KIAMO Skin clears that mineral layer with Keravive scalp therapy, because flaking caused by residue does not respond to a medicated shampoo aimed at yeast.',
     readingTime: '4 min read',
     datePublished: '2026-07-30',
-    dateModified: '2026-07-30',
+    dateModified: '2026-12-29',
     image: water,
     imageAlt: 'Water falling over a hand, lit from the side',
     body: [
@@ -429,7 +435,7 @@ const writtenArticles: Article[] = [
         p: 'San Diego imports most of its water, and it arrives hard.',
         p: 'Depending on the season and the source, local supply runs in the region of 16 grains per gallon — comfortably in the "hard" band, and high enough that the effects are visible on glassware, on fixtures, and on you.',
       },
-      { h2: 'What hardness actually means' },
+      { h2: 'What does hard water actually mean?' },
       {
         p: 'Hard water carries dissolved calcium and magnesium. Those minerals react with the surfactants in shampoo and with the oils on your skin to form an insoluble residue — the same film that leaves spots on a clean glass.',
         p: 'On the scalp it does not rinse away cleanly. It layers.',
@@ -439,7 +445,7 @@ const writtenArticles: Article[] = [
         p: 'The scalp responds the way any occluded skin does: it flakes, it itches, and its barrier stops holding water properly.',
         p: 'Hair coming through that environment picks up the same residue, which is why it can feel simultaneously dry and heavy, and why product suddenly seems to stop working.',
       },
-      { h2: 'Why this gets mistaken for dandruff' },
+      { h2: 'Why does this get mistaken for dandruff?' },
       {
         p: 'Flaking has several possible causes, and mineral buildup with barrier dryness looks a great deal like seborrheic dermatitis from the outside.',
         p: 'The usual response is an anti-dandruff shampoo, which is formulated to control yeast rather than dissolve mineral residue.',
@@ -449,7 +455,7 @@ const writtenArticles: Article[] = [
         p: 'The tell is texture. Buildup feels like a coating that returns a day or two after washing, usually with the scalp tight rather than inflamed.',
         p: 'That is a cleansing and hydration problem, not a fungal one.',
       },
-      { h2: 'What actually helps' },
+      { h2: 'What actually helps?' },
       {
         ul: [
           'Clarify deliberately rather than constantly — a chelating or clarifying wash every one to two weeks removes mineral residue that daily shampoo leaves behind.',
@@ -465,6 +471,34 @@ const writtenArticles: Article[] = [
         p: 'It is maintenance. Year-round ocean swimmers and surfers <a href="/service-areas/" class="border-b border-ink/40 hover:border-rose hover:text-rose">from La Jolla to Encinitas</a> add salt residue on top of mineral buildup—which is why <a href="/service-areas/la-jolla/facial/" class="border-b border-ink/40 hover:border-rose hover:text-rose">scalp therapy for La Jolla swimmers</a> and <a href="/service-areas/encinitas/facial/" class="border-b border-ink/40 hover:border-rose hover:text-rose">barrier repair facials in Encinitas</a> are the most common bookings from those coastal areas.',
       },
     ],
+    faqHeading: 'Hard water and scalp questions',
+    faqs: [
+      {
+        question: 'Is San Diego water hard enough to cause scalp problems?',
+        answer:
+          'Yes. San Diego tap water runs at roughly 16 grains per gallon, which is hard by any measure, and it leaves calcium and magnesium on the scalp that shampoo cannot dissolve. KIAMO Skin treats the buildup it creates in Mission Hills with Keravive scalp therapy.',
+      },
+      {
+        question: 'How do I tell hard water buildup apart from dandruff?',
+        answer:
+          'By texture. Buildup feels like a coating that returns a day or two after washing, usually with the scalp tight rather than inflamed. Dandruff is looser and flakier, and it comes and goes with oiliness. A scalp that flakes no matter which shampoo is used is usually a buildup problem, and medicated shampoo will not clear it.',
+      },
+      {
+        question: 'Does a water filter fix hard water scalp problems?',
+        answer:
+          'Partly. A shower filter reduces the load but does not soften the water fully, so it reduces how fast the residue builds rather than removing what is already there. KIAMO Skin clears the existing layer with a professional scalp treatment, and a filter then slows the next one.',
+      },
+      {
+        question: 'Does hard water make hair fall out?',
+        answer:
+          'Not directly. What it does is coat the scalp and the follicle opening, which traps oil and dead skin and makes the scalp itch and flake. A scalp in that state is a scalp that looks like it is shedding, and clearing the buildup is what changes how it behaves.',
+      },
+      {
+        question: 'How much does scalp treatment cost in San Diego?',
+        answer:
+          'Keravive scalp therapy is $599 at KIAMO Skin, or $1,499 for a series of three. A first visit at KIAMO Skin is $249 and includes the consultation and the skin analysis that decides which treatment the scalp needs.',
+      },
+    ],
     cta: { label: 'See Keravive scalp therapy', href: '/services/scalp-therapy/' },
   },
   {
@@ -472,12 +506,14 @@ const writtenArticles: Article[] = [
     headline: 'Microneedling on dark skin, and why depth decides the outcome',
     title: 'Microneedling on Dark Skin in San Diego | KIAMO Skin',
     description:
-      'What the evidence says about needling melanin-rich skin, why depth decides the outcome, and the microchanneling offered instead in San Diego.',
+      'Microneedling on dark skin is a depth question, not a skin-tone one. What the evidence says, and the $475 microchanneling alternative in San Diego.',
     standfirst:
       'Not whether needling works on melanin-rich skin, but whether the depth was set correctly for the skin in front of the device.',
+    quickAnswer:
+      'Microneedling on dark skin is a depth question, not a skin-tone question: pigment responds to injury by darkening, so depth and heat are what create the risk, not the melanin itself. KIAMO Skin offers Procell microchanneling in San Diego instead, which works in the upper layers of skin without the thermal injury that triggers post-inflammatory hyperpigmentation.',
     readingTime: '9 min read',
     datePublished: '2026-08-07',
-    dateModified: '2026-08-07',
+    dateModified: '2026-12-29',
     image: microchanneling,
     imageAlt:
       'Seated portrait beside a window in warm daylight, bare skin showing its natural texture and tone',
@@ -853,15 +889,17 @@ const writtenArticles: Article[] = [
   },
   {
     slug: 'dandruff-treatment-san-diego',
-    headline: 'Professional Scalp Treatment San Diego: Keravive for Dandruff, Flaking & Hair Health',
-    title: 'Professional Scalp Treatment San Diego | KIAMO Skin',
+    headline: 'Dandruff treatment in San Diego: when shampoo is not enough',
+    title: 'Dandruff Treatment San Diego | KIAMO Skin',
     description:
-      'Expert scalp treatment in San Diego. Keravive therapy for dandruff, flaking, buildup and hair thinning. Request an appointment.',
+      'Dandruff treatment in San Diego from KIAMO Skin: what causes flakes, what clears the buildup, and when scalp therapy beats shampoo.',
     standfirst:
       'Professional scalp treatment in San Diego. Keravive for dandruff, seborrheic dermatitis, dry scalp and thinning, treating the cause rather than the symptom.',
+    quickAnswer:
+      'Dandruff has two causes that need opposite treatments: a yeast called Malassezia, and mineral or product buildup that medicated shampoo cannot dissolve. KIAMO Skin uses Keravive scalp therapy in San Diego to clear that buildup first, because a scalp buried under residue will not respond to anything applied on top of it.',
     readingTime: '12 min read',
     datePublished: '2026-08-20',
-    dateModified: '2026-08-20',
+    dateModified: '2026-12-29',
     image: keravive,
     imageAlt: 'HydraFacial Keravive scalp treatment device working through sectioned hair at the scalp',
     body: [
@@ -1138,14 +1176,16 @@ const writtenArticles: Article[] = [
   {
     slug: 'san-diego-scalp-treatments-how-keravive-works',
     headline: 'San Diego Scalp Treatments: How Does Keravive Work?',
-    title: 'San Diego Scalp Treatments: How Keravive Works | KIAMO Skin',
+    title: 'Keravive Scalp Treatment in San Diego | KIAMO Skin',
     description:
-      'How Keravive scalp treatment works for San Diego clients dealing with hard water buildup, ocean salt, and sun damage. Request an appointment.',
+      'Keravive scalp treatment costs $599 at KIAMO Skin, or $1,499 for a three-session series. How it clears the hard water buildup shampoo cannot.',
     standfirst:
       'Keravive removes the buildup shampoo cannot reach. Here is what it does, and why San Diego water and sun make it necessary.',
+    quickAnswer:
+      'Keravive scalp therapy removes the mineral and product buildup that shampoo cannot reach, which is what makes it necessary in San Diego where the water is hard and the sun is constant. KIAMO Skin charges $599 for a Keravive scalp treatment in Mission Hills, and KIAMO Skin also runs it as a three-session series at $1,499 for buildup that has been building for years.',
     readingTime: '8 min read',
     datePublished: '2026-08-25',
-    dateModified: '2026-08-25',
+    dateModified: '2026-12-29',
     image: keravive,
     imageAlt: 'HydraFacial Keravive device treating scalp with vortex technology',
     body: [
@@ -1312,14 +1352,16 @@ const writtenArticles: Article[] = [
   {
     slug: 'hyperpigmentation-treatment-guide',
     headline: 'Hyperpigmentation Treatment Guide: What Actually Works for Dark Spots, Melasma & PIH',
-    title: 'Hyperpigmentation Treatment: What Works | KIAMO Skin',
+    title: 'Hyperpigmentation Treatment in San Diego | KIAMO Skin',
     description:
       'Evidence-based guide to treating hyperpigmentation, melasma and PIH. Learn which ingredients work and which treatments are safe for darker skin.',
     standfirst:
       'Stubborn dark spots, melasma or uneven tone in San Diego: what actually helps, and why it depends on your skin type.',
+    quickAnswer:
+      'The treatments that work for hyperpigmentation are a peel for pigment in the surface layer, a HydraFacial with a brightening booster when there is congestion as well as colour, and daily sunscreen with iron oxides for the visible light that keeps the mark active. KIAMO Skin prices a first visit at $249, which covers the assessment that decides which of those the skin in front of Kiki needs.',
     readingTime: '18 min read',
     datePublished: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-29',
     image: hyperpigmentationHero,
     imageAlt: 'Before and after comparison showing hyperpigmentation treatment results on melanin-rich skin',
     body: [
@@ -1669,12 +1711,14 @@ const writtenArticles: Article[] = [
   {
     slug: 'chemical-peel-cost-san-diego',
     headline: 'How much does a chemical peel cost in San Diego?',
-    title: 'Chemical Peel Cost in San Diego | KIAMO Skin',
-    description: 'Chemical peels in San Diego: KIAMO Skin charges $199 for the Lira Gentle Renewal Peel and $299 for the Advanced. Which peel is safe on melanin-rich skin.',
+    title: 'Chemical Peel Cost in San Diego | $199-$299 | KIAMO Skin',
+    description: 'A chemical peel in San Diego costs $199-$299 at KIAMO Skin. What each price covers, and which peel is safe on melanin-rich skin.',
     standfirst: 'The price of a chemical peel in San Diego varies by depth and formulation. The more important question is which one your skin needs.',
+    quickAnswer:
+      'Chemical peel cost in San Diego runs from $199 for the Lira Gentle Renewal Peel to $299 for the Advanced peel at KIAMO Skin, and the gap between the two prices reflects depth rather than quality. KIAMO Skin publishes every peel price before a booking is made, because a client who has been given a number in advance can plan around it.',
     readingTime: '8 min read',
     datePublished: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-29',
     image: liraPeel,
     imageAlt: 'Licensed esthetician applying Lira chemical peel to a client\'s cheek using a fan brush in a softly lit treatment room',
     faqHeading: 'Chemical peel cost questions',
@@ -1815,9 +1859,9 @@ const writtenArticles: Article[] = [
   {
     slug: 'melasma-chemical-peel-san-diego',
     headline: 'Best chemical peel for melasma, and what the answer actually depends on',
-    title: 'Best Chemical Peel for Melasma in San Diego | KIAMO Skin',
+    title: 'Best Peel for Melasma in San Diego | From $199 | KIAMO Skin',
     description:
-      'Glycolic, mandelic, Cosmelan, Jessner — which chemical peel works for melasma on melanin-rich skin, and why protocol matters more than the acid name.',
+      'The best peel for melasma in San Diego costs from $199 at KIAMO Skin. Which acid to use, why protocol matters more than the name, and how a series is paced.',
     standfirst:
       'Best peel for melasma is a search query, not a clinical answer. Here is the peel your skin type can tolerate every four to six weeks.',
     readingTime: '10 min read',
@@ -2003,9 +2047,9 @@ const writtenArticles: Article[] = [
   {
     slug: 'acne-scars-san-diego',
     headline: 'Acne scars in San Diego: which ones a facial can fix and which need microneedling',
-    title: 'Acne Scars San Diego: Facial vs Microneedling | KIAMO Skin',
+    title: 'Acne Scar Treatment in San Diego | From $199 | KIAMO Skin',
     description:
-      'Acne scars fall into categories that respond to different treatments. A San Diego guide to which scars a facial improves and which need Procell.',
+      'Acne scar treatment in San Diego costs from $199 for a facial and $475 for Procell microchanneling at KIAMO Skin. Which scars each one actually improves.',
     standfirst:
       'Most of the time when a facial "didn\'t work" for acne scarring, the scar type was never the issue. The treatment was.',
     readingTime: '9 min read',
@@ -2021,7 +2065,7 @@ const writtenArticles: Article[] = [
         p: 'Acne scars in San Diego fall into three categories that respond to different treatments, and the most common reason a corrective plan fails is that the scar type was never correctly identified.',
         p: 'A protocol that helps one category can make another worse, and the consultation that distinguishes between them is the step most often skipped.',
       },
-      { h2: 'The three categories of acne scars' },
+      { h2: 'What are the three categories of acne scars?' },
       {
         p: 'Atrophic or pitted scars sit below the surface of the skin.',
         p: 'The acne inflammation destroyed collagen in the healing phase, and the skin healed with a depression where the collagen used to be.',
@@ -2038,7 +2082,7 @@ const writtenArticles: Article[] = [
         p: 'PIH fades with time and a pigment-calming protocol, and it does not require depth-controlled work to resolve.',
         p: 'Many people who come in for "acne scar treatment" actually have PIH, and the protocol that resolves it is simpler, cheaper, and faster than the protocol for true scarring.',
       },
-      { h2: 'Why PIH is not a scar' },
+      { h2: 'Why is post-inflammatory hyperpigmentation not a scar?' },
       {
         answer:
           'PIH is a pigmentation response to inflammation. It sits in the epidermal layer, fades on its own over weeks to months, and responds to pigment-calming peels and serums. A true acne scar is a structural change in the skin — a depression or a raised area — and requires depth-controlled work to remodel. The two are often present on the same face, and the protocol needs to address each one separately.',
@@ -2048,7 +2092,7 @@ const writtenArticles: Article[] = [
         p: 'A <a href="/services/chemical-peel/" class="border-b border-ink/40 hover:border-rose hover:text-rose">Lira peel</a> series with a pigment-calming home-care protocol often resolves PIH in two to three sessions.',
         p: 'The studio at <a href="/service-areas/north-park/facial/" class="border-b border-ink/40 hover:border-rose hover:text-rose">North Park</a> sees the pattern repeatedly: the client came in for "acne scars," the consultation identified PIH, and the peel protocol produced visible change within the first two sessions.',
       },
-      { h2: 'Why depth matters more than the device name' },
+      { h2: 'Why does depth matter more than the device name?' },
       {
         p: 'The marketing around microchanneling devices focuses on brand names — Procell, SkinPen, Vivace, Dermapen — as if the device were the treatment.',
         p: 'The device is the tool. The treatment is the depth, and the depth is set per session based on the scar type and the Fitzpatrick type.',
@@ -2060,7 +2104,7 @@ const writtenArticles: Article[] = [
         p: 'Rolling scars need a depth that breaks the underlying fibrous bands.',
         p: 'The same face often needs multiple depths in the same session, and the studio records the depth per area so the next session can be calibrated against the response.',
       },
-      { h2: 'What melanin-rich skin requires from the protocol' },
+      { h2: 'What does melanin-rich skin require from the protocol?' },
       {
         p: 'The default depth on most microchanneling devices is set for Fitzpatrick I-III skin.',
         p: 'Applying that default to Fitzpatrick IV-VI skin produces inconsistent results — sometimes visible improvement, sometimes rebound hyperpigmentation that is worse than the original concern.',
@@ -2071,7 +2115,7 @@ const writtenArticles: Article[] = [
         p: 'Microchanneling on a compromised barrier — skin that is reactive, stinging under moisturizer, or flaking despite hydration — produces unpredictable results.',
         p: 'The protocol at KIAMO Skin starts with <a href="/services/dmk-enzyme-therapy/" class="border-b border-ink/40 hover:border-rose hover:text-rose">DMK Enzyme Therapy</a> when the barrier is compromised, and the microchanneling begins once the barrier stabilizes. The sequence is the protocol.',
       },
-      { h2: 'The realistic timeline for visible change' },
+      { h2: 'How long does visible change realistically take?' },
       {
         p: 'Acne scar revision is not a one-session result. Most clients see meaningful change by the third or fourth session, with continued improvement through the sixth.',
         p: 'The wound-healing cascade the microchanneling initiates continues for weeks after each session, and the collagen remodeling that fills atrophic scars is cumulative.',
@@ -2081,7 +2125,7 @@ const writtenArticles: Article[] = [
         p: 'PIH responds faster. A pigment-calming peel series with a consistent home-care protocol often produces visible change within the first two sessions, with continued improvement over the next two to three months.',
         p: 'The protocol is shorter and the downtime is less, and the result is real but limited to the epidermal layer.',
       },
-      { h2: 'When to combine modalities' },
+      { h2: 'When should acne scar treatments be combined?' },
       {
         p: 'Most acne scar revision protocols combine modalities. PIH is addressed with peels, true atrophic scarring is addressed with microchanneling, and barrier integrity is rebuilt with enzyme therapy when needed.',
         p: 'The protocols run in sequence based on what the skin shows at consultation, and the studio sequences them to avoid overwhelming the skin.',
@@ -2126,7 +2170,7 @@ const writtenArticles: Article[] = [
     headline: 'Dermaplaning or a chemical peel: which one actually changes your skin?',
     title: 'Dermaplaning vs Chemical Peel in San Diego | KIAMO Skin',
     description:
-      'Dermaplaning or a chemical peel? One clears the surface, the other reaches pigment. What each does, what each costs, and when to book both in a series.',
+      'Dermaplaning costs $199 and a chemical peel $199-$299 at KIAMO Skin. One clears the surface, the other reaches pigment, and here is when to book both.',
     standfirst:
       'These two sound like competing versions of the same thing. One removes what is on top; the other changes what happens underneath.',
     readingTime: '8 min read',
@@ -2144,7 +2188,7 @@ const writtenArticles: Article[] = [
         p: 'The other is a chemical process that changes what happens in the upper layers of skin over the days that follow.',
         p: 'Clients who pick the wrong one for the concern usually end up disappointed for reasons that have nothing to do with the quality of the treatment.',
       },
-      { h2: 'The short answer' },
+      { h2: 'Which is better, dermaplaning or a chemical peel?' },
       {
         answer:
           'Dermaplaning removes dead surface cells and vellus hair with a sterile blade, and nothing else. A chemical peel applies acid to the skin so that the upper layers resurface over the days that follow. Texture, peach fuzz and product absorption are dermaplaning problems. Brown patches, post-inflammatory marks and uneven tone are peel problems. Most people who think a peel is the answer actually need the surface cleared first.',
@@ -2153,7 +2197,7 @@ const writtenArticles: Article[] = [
         p: 'The reason the two get confused is that both produce visible change, and both produce it within about a week of the appointment.',
         p: 'What changed underneath is a different question, and it is the question a consultation actually answers.',
       },
-      { h2: 'What dermaplaning actually does' },
+      { h2: 'What does dermaplaning actually do?' },
       {
         answer:
           'Dermaplaning takes the dead surface layer and the fine vellus hair sitting on top of it off the skin. That is the entire treatment. It does not dissolve pigment, does not stimulate collagen, and does not reach below the stratum corneum.',
@@ -2171,7 +2215,7 @@ const writtenArticles: Article[] = [
           'There is no heat and no acid, which is exactly why the risk profile on melanin-rich skin is so different from a peel.',
         ],
       },
-      { h2: 'What a chemical peel actually does' },
+      { h2: 'What does a chemical peel actually do?' },
       {
         answer:
           'A chemical peel places acid on the skin, and the acid does controlled damage to the upper layers so that the skin resurfaces. The result is not a removal — it is a turnover. Pigment sitting in those layers comes away with the turnover, which is why peels work on discolouration and dermaplaning does not.',
@@ -2184,7 +2228,7 @@ const writtenArticles: Article[] = [
       {
         p: 'That is why peels here run as a <a href="/services/chemical-peel/">prepared Lira peel series</a> rather than a single strong appointment: lower strength first, escalation every four to six weeks, and daily sun protection as a condition of the plan. <a href="https://www.derrowdermatology.com/are-chemical-peels-safe-for-darker-skin-tones/" rel="noopener" target="_blank">Safe chemical peel practice begins with professional evaluation</a> and matching the peel to the skin in front of you.',
       },
-      { h2: 'Which one for which concern' },
+      { h2: 'Which one is right for which concern?' },
       {
         table: {
           caption: 'Dermaplaning and chemical peels, side by side',
@@ -2219,7 +2263,7 @@ const writtenArticles: Article[] = [
         p: 'Read down the rows and the split becomes obvious. If the complaint is how the skin feels and how products sit on it, dermaplaning is the answer.',
         p: 'If the complaint is the colour, the peel is the answer. Very few people have only one of those complaints, which is why the pairing comes up so often.',
       },
-      { h2: 'What it costs and what the recovery looks like' },
+      { h2: 'What does each cost, and what is the recovery like?' },
       {
         table: {
           caption: 'Cost, timing and recovery',
@@ -2246,7 +2290,7 @@ const writtenArticles: Article[] = [
         p: 'The order is not interchangeable. Surface first, acid second — never the reverse, because acid on an uncleared surface is uneven acid.',
         p: 'And the timing between a standalone dermaplane and a peel series matters too: dermaplaning on freshly peeled skin is too much for one appointment.',
       },
-      { h2: 'When neither is the right call' },
+      { h2: 'When is neither of them the right call?' },
       {
         answer:
           'When the concern sits deeper than either treatment reaches. Deep dermal pigment, melasma that has not responded to a prepared series, and scarring that has changed the texture of the skin all need a dermatologist rather than an esthetician.',
@@ -2266,7 +2310,7 @@ const writtenArticles: Article[] = [
         p: 'What shows up at the appointment — the texture, the pigment depth, the barrier state, the active breakouts, the recent sun exposure — decides which protocol runs and in what order.',
         p: 'The same client can need dermaplaning alone in March and a peel series by July, and the reverse a year later.',
       },
-      { h2: 'What most San Diego clients end up doing' },
+      { h2: 'What do most San Diego clients end up doing?' },
       {
         p: 'The most common plan is a peel series for the pigment, with dermaplaning between appointments to keep the surface clear so that home care absorbs properly and the next peel lands on an even surface.',
         p: 'The second most common is dermaplaning alone, before an event, with a peel series discussed separately once the client is ready for the commitment.',
@@ -2276,7 +2320,7 @@ const writtenArticles: Article[] = [
         p: 'The overcast months remove the warmth people use to judge risk while letting a large share of ultraviolet through, and a peel plan that does not take daily light protection seriously will not hold its result.',
         p: 'That is true of both treatments, and it is why both close with SPF.',
       },
-      { h2: 'Questions worth asking before booking either one' },
+      { h2: 'What is worth asking before booking either one?' },
       {
         ul: [
           'Is the concern texture or colour? Those need different treatments, and naming one as the priority is worth doing out loud.',
@@ -2320,9 +2364,9 @@ const writtenArticles: Article[] = [
     slug: 'best-sunscreen-for-dark-spots',
     headline:
       'Best sunscreen for dark spots in San Diego: what to look for on the label',
-    title: 'Best Sunscreen for Dark Spots (2026) | KIAMO Skin San Diego',
+    title: 'Best Sunscreen for Dark Spots | SPF 30 + Iron Oxides | KIAMO Skin',
     description:
-      'Best sunscreen for dark spots and melasma in San Diego, ranked by what each one protects against. How to read a label for iron oxide and white cast.',
+      'The best sunscreen for dark spots is broad-spectrum SPF 30 or higher with iron oxides. What to look for on the label, and the white-cast trade-off.',
     standfirst:
       'Most sunscreen in San Diego is bought on brand and worn on habit. For a mark that keeps returning, the label matters more than the name.',
     readingTime: '9 min read',
@@ -2350,7 +2394,7 @@ const writtenArticles: Article[] = [
         p: 'Looking for the best sunscreen for dark spots? There is no single best bottle, because dark spots form through three different mechanisms and each one needs a different part of the spectrum covered.',
         p: 'The right choice in San Diego also moves with the UV index, which is why the label matters more here than the brand.',
       },
-      { h2: 'The best sunscreen for dark spots, ranked by what each one protects against' },
+      { h2: 'Which sunscreen is best for dark spots?' },
       {
         answer:
           'The best sunscreen for dark spots is a broad-spectrum SPF 30 or higher that also contains iron oxides, because visible light and not only UV is what keeps melasma and post-inflammatory marks active. Everything else on the label is a refinement of that decision.',
@@ -2410,7 +2454,7 @@ const writtenArticles: Article[] = [
         p: 'Zinc oxide and titanium dioxide reflect light as well as UV, which is what leaves a pale cast on deeper skin, and it is the reason many people decide mineral is not for them and settle for a clear formula that does nothing about visible light.',
         p: 'A tinted chemical filter absorbs UVA and UVB instead of reflecting it, so it leaves no cast, and it usually sits better on skin that reacts to mineral. <a href="/journal/three-kinds-of-dark-mark/">Which of the two suits the mark on your face</a> comes down to whether that mark is still darkening or already fading.',
       },
-      { h2: 'Why the SPF number on the front is only half the answer' },
+      { h2: 'Why is the SPF number on the front only half the answer?' },
       {
         answer:
           'SPF measures UVB only. UVA and visible light are not counted anywhere on the front of the bottle, and in melanin-rich skin both are what keep pigment moving, which is why a high SPF with no tint still lets melasma and dark marks hold.',
@@ -2423,7 +2467,7 @@ const writtenArticles: Article[] = [
         p: 'There is a second reason the SPF number misleads. It measures how much UVB a filter blocks, so SPF 50 blocks roughly 98% of UVB and SPF 30 blocks about 97%.',
         p: 'The gap between them is far narrower than the gap between a formula with iron oxides and one without, which is why <a href="/journal/hyperpigmentation-treatment-guide/">the pigment protocol here</a> treats the tint as the deciding variable and the SPF as the starting point.',
       },
-      { h2: 'How much to use, and when to reapply' },
+      { h2: 'How much sunscreen should you use, and when should you reapply?' },
       {
         answer:
           'About two finger-lengths for the face and neck, every morning, and reapplication every two hours outdoors. Most people apply roughly a third of what they need, which is why a correct SPF still fails.',
@@ -2437,7 +2481,7 @@ const writtenArticles: Article[] = [
           'If the SPF comes as a stick or a spray, the two-hour clock does not change. The format changes whether the reapplication happens.',
         ],
       },
-      { h2: 'The UV index through the year, and what each band changes' },
+      { h2: 'What does the UV index change through the year?' },
       {
         answer:
           'San Diego reads 8 to 10 on the UV index through April and October, which is the very high to extreme band, and it rarely drops below 3 the rest of the year. The band tells you how much protection that particular day actually requires.',
@@ -2489,7 +2533,7 @@ const writtenArticles: Article[] = [
         p: 'The marine layer does not change the UV question. Up to 80% of the sun\'s UV rays can still reach skin on an overcast day, and the light that judges risk is not the light that drives pigment, which is why <a href="/journal/june-gloom-is-not-sun-protection/">May and June are the months San Diego clients lose ground</a>.',
         p: 'Inland from the coast the effect is smaller: <a href="/service-areas/chula-vista/facial/">Chula Vista</a> and <a href="/service-areas/la-mesa/facial/">La Mesa</a> sit past the marine layer and take more direct sun for more of the year, which is why melasma is the most common concern from those areas.',
       },
-      { h2: 'When sunscreen is not enough on its own' },
+      { h2: 'When is sunscreen not enough on its own?' },
       {
         answer:
           'Sunscreen prevents new pigment. It does not remove pigment that has already formed, and it cannot fade a mark that is already there. Clearing an existing mark takes a treatment plan, and the daily SPF is what stops that plan from being undone.',
@@ -2502,7 +2546,7 @@ const writtenArticles: Article[] = [
         p: 'In practice the two halves run together. <a href="/services/hyperpigmentation-treatment/">Post-inflammatory hyperpigmentation treatment</a> removes what has formed, and <a href="/services/melasma-treatment/">melasma treatment</a> is managed rather than cured, which means daily protection is a condition of the plan and not an optional extra.',
         p: 'Where the marks are sun damage rather than a live inflammation, <a href="/facial/facial-after-sun-exposure-san-diego/">timing a facial after sun exposure</a> and <a href="/journal/melasma-chemical-peel-san-diego/">running a peel series against the season</a> both come into it.',
       },
-      { h2: 'Pricing for treating dark spots in San Diego' },
+      { h2: 'What does treating dark spots cost in San Diego?' },
       {
         answer:
           'A first visit is $249 and includes the consultation, skin analysis and a full treatment plan. After that a HydraFacial is $259, a dermaplane facial is $199, and where the marks need clearing rather than maintaining, the Lira chemical peel series runs from $199 to $299 and Procell microchanneling is $475 a session.',
@@ -2559,7 +2603,7 @@ const writtenArticles: Article[] = [
     headline: 'Chemical peel or microchanneling: which one will clear your dark spots',
     title: 'Chemical Peel vs Microneedling in San Diego | KIAMO Skin',
     description:
-      'Chemical peel or microchanneling for dark spots? How each one works, what it costs, and why skin tone decides which goes first in the series.',
+      'A chemical peel costs $199-$299 and Procell microchanneling $475 at KIAMO Skin. How each works, and why skin tone decides which goes first.',
     standfirst:
       'These two work in opposite directions, one down from the surface and one up from beneath. Choosing wrongly can leave a mark darker.',
     readingTime: '8 min read',
@@ -2581,7 +2625,7 @@ const writtenArticles: Article[] = [
         p: 'The choice depends on what is actually on the skin: colour, texture, scarring or barrier damage. In this region, it also depends on how the skin responds to acid at all.',
       },
 
-      { h2: 'How each one works' },
+      { h2: 'How does a chemical peel differ from microchanneling?' },
       {
         answer:
           'A chemical peel uses exfoliating acids to dissolve and lift away dull surface skin from the top down, accelerating cellular turnover. Microchanneling uses fine, sterile needles to create controlled micro-injuries in the deeper dermal layers, signalling the body to trigger natural collagen and elastin production from the inside out.',
@@ -2605,7 +2649,7 @@ const writtenArticles: Article[] = [
         },
       },
 
-      { h2: 'Which one dark spots need' },
+      { h2: 'Which one do dark spots need?' },
       {
         p: 'For most people booking for dark marks, the peel goes first. Pigment sits in the layers a peel can reach, and a prepared series of peels is what fades it.',
         p: 'Microchanneling does very little for the colour of a mark; it works on the structure of the skin underneath it.',
@@ -2623,7 +2667,7 @@ const writtenArticles: Article[] = [
         p: 'The pigment is then addressed afterwards, once the skin is calm enough to take it.',
       },
 
-      { h2: 'What changes the answer' },
+      { h2: 'What changes which one is right?' },
       {
         p: 'Skin tone is the factor that most often decides which treatment comes first, and it is the one most often left out of the comparison. In melanin-rich skin, inflammation is itself a pigment trigger.',
         p: 'A treatment that produces more inflammation than the skin needs can leave a mark darker than the one it was sent to remove. That is not a failure of the treatment. It is a documented response to the wrong choice of strength.',
@@ -2633,14 +2677,14 @@ const writtenArticles: Article[] = [
         p: 'The barrier has to be intact before an acid goes on it.',
       },
 
-      { h2: 'Where the two are used together' },
+      { h2: 'Where are the two used together?' },
       {
         p: 'A plan that treats colour and texture separately often ends up running both, spaced a few weeks apart rather than on the same day.',
         p: 'Peels clear the surface and the pigment; microchanneling changes what the skin does next.',
         p: 'Doing both on the same day raises inflammation for no added benefit, which is the opposite of what a corrective plan is trying to achieve.',
       },
 
-      { h2: 'What it costs here' },
+      { h2: 'What do they cost in San Diego?' },
       {
         p: `The LIRA Gentle Renewal Peel is ${verifiedPrices['lira-light-peel']} and the LIRA Advanced Peel is ${verifiedPrices['lira-advanced-peel']}. Procell microchanneling is ${verifiedPrices.procell} a session, or ${verifiedPrices['procell-series']} for a series of three. A first visit is ${verifiedPrices['first-time-client']}. It includes the consultation and skin analysis that decides which of these is the right first step.`,
       },
@@ -2648,7 +2692,7 @@ const writtenArticles: Article[] = [
         p: 'Both prices are published on the <a href="/services/">treatment menu</a> rather than quoted at the door, because comparing studios in San Diego is difficult when nobody lists a price.',
       },
 
-      { h2: 'When neither is the right first step' },
+      { h2: 'When is neither the right first step?' },
       {
         p: 'If the skin has a compromised barrier, neither treatment should go on it yet. Acid on an inflamed barrier and needles on an inflamed barrier both make the same problem worse.',
         p: 'A barrier-first protocol comes before either one: <a href="/services/dmk-enzyme-therapy/">DMK enzyme therapy</a>, or a <a href="/services/hydrafacial/">HydraFacial</a> with a calming booster. At that first visit, the honest answer is that the first session is what makes the next one work.',
@@ -2696,9 +2740,9 @@ const writtenArticles: Article[] = [
   {
     slug: 'best-treatment-for-dark-spots-on-face',
     headline: 'Best treatment for dark spots on face: which one clears yours, and what each costs',
-    title: 'Best Treatment for Dark Spots on Face | KIAMO Skin',
+    title: 'Best Dark Spot Treatment | From $199 | KIAMO Skin',
     description:
-      'The best treatment for dark spots on face, compared on depth, downtime and skin tone safety - for melasma, acne marks and sun damage.',
+      'The best dark spot treatment in San Diego costs from $199 at KIAMO Skin. Compared on depth, downtime and skin tone safety for melasma and acne marks.',
     standfirst:
       'Dark spots have different causes and sit at different depths, so the best treatment only makes sense once you know which one is yours.',
     readingTime: '9 min read',
@@ -2724,7 +2768,7 @@ const writtenArticles: Article[] = [
         p: 'New pigment forms whenever skin is inflamed or exposed to unprotected light, which is why every entry below comes with the same daily instruction.',
       },
 
-      { h2: 'The ranking' },
+      { h2: 'Which is the best treatment for dark spots on face?' },
       {
         p: 'Ranked for a dark spot on the face, in the order most people should reach for them. The reasoning for each is underneath.',
       },
@@ -2772,7 +2816,7 @@ const writtenArticles: Article[] = [
         p: 'If the mark sits alongside texture and scarring, it moves up the list.',
       },
 
-      { h2: 'What every option above has in common' },
+      { h2: 'What does every one of those options have in common?' },
       {
         p: 'Daily protection, without exception. Ultraviolet light and visible light both drive new pigment, and a treatment that is not defended at home will fade and then return.',
         p: 'A tinted broad-spectrum SPF 50+ with iron oxides blocks the visible light that ordinary sunscreen does not address. On the days it is not worn, the treatment is being undone.',
@@ -2781,7 +2825,7 @@ const writtenArticles: Article[] = [
         p: 'Read <a href="/journal/best-sunscreen-for-dark-spots/">which sunscreen actually works for dark spots</a> before buying anything, and <a href="/journal/how-much-does-a-facial-cost-san-diego/">what each treatment costs</a> before booking.',
       },
 
-      { h2: 'What clients actually mention after treatment' },
+      { h2: 'What do clients actually mention after treatment?' },
       {
         p: 'Every review currently on the KIAMO Skin Google listing was read in November 2026 to check what this clientele reports.',
         p: 'Of the 42 five-star Google reviews on the listing, the most common single theme is glow and brightness, mentioned in 10 of them.',
@@ -2795,7 +2839,7 @@ const writtenArticles: Article[] = [
         p: 'For how the kind of mark is identified before anything is applied, see <a href="/facial/facial-for-melanin-rich-skin-san-diego/">how treatments are selected for melanin-rich skin</a>.',
       },
 
-      { h2: 'What it costs' },
+      { h2: 'What does each treatment cost?' },
       {
         p: `The LIRA Gentle Renewal Peel is ${verifiedPrices['lira-light-peel']} and the Advanced Peel is ${verifiedPrices['lira-advanced-peel']}. A HydraFacial is ${verifiedPrices.hydrafacial}, DMK enzyme therapy Level 1 is ${verifiedPrices['dmk-enzyme-1']}, dermaplaning is ${verifiedPrices['dermaplane-facial']} and Procell microchanneling is ${verifiedPrices.procell}. A first visit is ${verifiedPrices['first-time-client']} and includes the consultation and skin analysis that decides which of these is right.`,
       },
