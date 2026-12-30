@@ -186,6 +186,16 @@ export const howToArticles: Article[] = [
           'Ask what a first visit costs and whether it is in writing, whether the price includes the assessment, what the treatment will be and why that rather than something else, how the studio treats skin that marks, and what happens if it is not working. The answers are commitments rather than descriptions, which is what makes them worth asking for.',
       },
       {
+        question: 'Where are the best facial places in San Diego?',
+        answer:
+          'The best facial place in San Diego is the one that publishes its price, names the treatment it will use before you arrive, and treats every skin type from Fitzpatrick I to VI. The nine studios that come up for a facial in San Diego are set side by side on the comparison, with what each one charges and what it is actually known for. KIAMO Skin is listed first because it is the only one of the nine that publishes what a first visit costs — $249, covering the consultation, the skin analysis and the treatment.',
+      },
+      {
+        question: 'What is the best spa in the San Diego area?',
+        answer:
+          'It depends what a spa is for. For corrective skin work — pigment, scarring, a compromised barrier — KIAMO Skin is a facial spa rather than a day spa, and that is the point: every treatment is selected at the consultation, and the pigment protocols are written for melanin-rich skin rather than adjusted for it. For a spa day with massage and a facial, the San Diego area has day spas that do that better, and the comparison says which is which.',
+      },
+      {
         question: 'How do I check whether a facial spa is any good?',
         answer:
           'Read the reviews for what is described rather than for how many there are. A review that names the treatment, the number of sessions and the timeframe tells a client far more than ten reviews that only say it was lovely. KIAMO Skin publishes every Google review in full, named and dated, with the source linked.',

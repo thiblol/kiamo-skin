@@ -37,6 +37,7 @@ import MembershipSchema from '../components/schema/MembershipSchema.astro';
 import BreadcrumbSchema from '../components/schema/BreadcrumbSchema.astro';
 import PageHero from '../components/PageHero.astro';
 import FaqSchema from '../components/schema/FaqSchema.astro';
+import PriceListSchema from '../components/schema/PriceListSchema.astro';
 import { tiers, memberBenefits, flexibility, ledger, firstMonths, terms } from '../data/memberships';
 import { membershipFaqs } from '../data/membership-faqs';
 import { business, verifiedPrices } from '../config/business';
@@ -49,6 +50,35 @@ import { getServiceTestimonials } from '../data/testimonials';
 
 const title = 'Monthly Facial Membership San Diego - LUX Plan | KIAMO Skin';
 const description = `Monthly facial memberships in San Diego from KIAMO Skin. LUX pairs two corrective treatments in one visit at ${verifiedPrices['membership-lux']}/month. Request an appointment.`;
+
+/**
+ * The tier table, as data.
+ *
+ * WHY THIS EXISTS
+ *
+ * Google already cites this page. For the query "does kiamoskin skin sell
+ * gift cards or is there a membership price", the AI Overview reproduced
+ * all three tiers as a table:
+ *
+ *   GLOW      $199 / month   One monthly facial or HydraFacial (regularly $259)
+ *   LUX       $299 / month   One customized corrective treatment per month
+ *   OPULENCE  $399 / month   Top-tier monthly corrective treatment, 15% off…
+ *
+ * It took that table from this page. But the page as it stood rendered the
+ * tiers as three cards with prose, and carried no table element at all —
+ * and a table is the shape an answer engine lifts most cleanly. The page
+ * was being quoted for something it did not visibly contain.
+ *
+ * So the tiers are now in a real table with a real caption, and the same
+ * three prices are emitted as an OfferCatalog. Nothing is added to the
+ * numbers: every price below is the published monthly rate.
+ */
+const tierTable = tiers.map((tier) => ({
+  name: `${tier.name} membership`,
+  price: `${tier.price} / month`,
+  description: tier.summary,
+  path: '/membership/',
+}));
 ---
 
 <BaseLayout {title} {description}
@@ -56,6 +86,12 @@ const description = `Monthly facial memberships in San Diego from KIAMO Skin. LU
   <MembershipSchema slot="head" />
   <BreadcrumbSchema slot="head" trail={[{ name: 'Membership', path: '/membership' }]} />
   <FaqSchema slot="head" faqs={membershipFaqs} />
+  <PriceListSchema
+    slot="head"
+    name="KIAMO Skin monthly membership prices"
+    description="The three published monthly membership prices at KIAMO Skin in Mission Hills, San Diego, and what each tier includes."
+    items={tierTable}
+  />
 
   <article>
     {/* 1 — Hero. Aspiration only; no pricing pressure this early. The photo
@@ -296,6 +332,44 @@ const description = `Monthly facial memberships in San Diego from KIAMO Skin. LU
           >{' '}
           assesses the skin first and the plan follows from it.
         </p>
+      </div>
+
+      {/* The tier table.
+
+          The cards above are the argument; this is the record. Google is
+          already citing this page for its three monthly prices, and it
+          reproduces them as a table — so the page needs a table to be
+          cited from. The caption states what the table is, the same way the
+          price table on /pricing/ does, and every figure is the published
+          monthly rate. */}
+      <div class="mt-16 overflow-x-auto">
+        <table class="w-full border-collapse text-left">
+          <caption class="t-meta pb-4 text-left">
+            The three monthly membership prices at KIAMO Skin in Mission Hills, San Diego, and
+            what each tier is for.
+          </caption>
+          <thead>
+            <tr class="border-b border-line">
+              <th class="t-eyebrow py-4 pr-6 align-bottom text-ink-soft">Plan</th>
+              <th class="t-eyebrow py-4 pr-6 align-bottom text-ink-soft">Who it is for</th>
+              <th class="t-eyebrow py-4 align-bottom text-ink-soft">Monthly price</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              tiers.map((tier) => (
+                <tr class="border-b border-line align-top">
+                  <th scope="row" class="py-5 pr-6 align-top font-normal">
+                    <span class="t-service text-[1rem]">{tier.name}</span>
+                    <span class="t-meta mt-1 block text-ink-soft">{tier.position}</span>
+                  </th>
+                  <td class="t-body py-5 pr-6 text-[0.9375rem] text-ink-soft">{tier.summary}</td>
+                  <td class="t-price py-5 whitespace-nowrap text-rose">{tier.price} / month</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
       </div>
     </section>
 

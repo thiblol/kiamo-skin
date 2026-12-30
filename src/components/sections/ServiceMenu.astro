@@ -107,13 +107,21 @@ const isConsultation = (price: string) => price.startsWith('Pricing at');
                     added to the heading as well. So the separate element
                     goes, and the heading is the one place the price is.
 
-                    No duration and no discount: the studio publishes no
-                    treatment length, and a percentage off a price the
-                    studio has not published would be a claim it does not
-                    make. */}
+                    No discount: a percentage off a price the studio has not
+                    published would be a claim it does not make.
+
+                    The duration sits in the heading with the price, for the
+                    same reason. Google quotes a treatment's name, its
+                    length and its cost as one unit — "Foundrié Glow (40
+                    min)" at $99 — because a price without a duration is not
+                    comparable. Only the treatments where the studio
+                    publishes an appointment length carry one. */}
                 <h3 class="t-service text-[1.0625rem] md:text-[1.3125rem]">
                   <a href={servicePath(s.slug)} class="hover:text-rose">
                     {s.name}
+                    {s.duration && (
+                      <span class="t-meta whitespace-nowrap text-ink-soft"> ({s.duration})</span>
+                    )}
                     {price && (
                       <span
                         class:list={[

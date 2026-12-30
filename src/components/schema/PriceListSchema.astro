@@ -37,6 +37,15 @@ interface Props {
     description: string;
     /** The page for the treatment this price is for. */
     path: string;
+    /**
+     * How long the treatment runs, where the studio publishes one.
+     *
+     * Google quotes a treatment's name, its length and its price as one
+     * unit, so the duration travels with the name in the Offer's
+     * itemOffered rather than sitting in a separate field that nothing
+     * would connect.
+     */
+    duration?: string;
   }[];
 }
 
@@ -67,16 +76,20 @@ const schema = {
   isPartOf: { '@id': businessId(site) },
   itemListElement: items.map((item) => {
     const price = amount(item.price);
+    // The name carries the duration, so the three facts an answer engine
+    // quotes together — what it is, how long it takes, what it costs —
+    // are one string rather than three disconnected fields.
+    const quotedName = item.duration ? `${item.name} (${item.duration})` : item.name;
     return {
       '@type': 'Offer',
-      name: item.name,
+      name: quotedName,
       description: item.description,
       ...(price
         ? { price, priceCurrency: 'USD' }
         : {}),
       itemOffered: {
         '@type': 'Service',
-        name: item.name,
+        name: quotedName,
         description: item.description,
         url: absolute(item.path, site),
       },

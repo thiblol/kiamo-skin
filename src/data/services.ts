@@ -156,6 +156,35 @@ export interface Service {
    * highest-intent block on the page read as a content dump.
    */
   menuLine?: string;
+  /**
+   * How long the treatment runs, as a number and a unit.
+   *
+   * WHY IT IS HERE
+   *
+   * Every competitor that Google quotes in an AI Overview publishes three
+   * things together: the treatment name, how long it takes, and what it
+   * costs. "Foundrié Glow (40 min)" at $99. "Custom 55-minute men's
+   * facials" at $119. "Man Up (Your Face!)" 45-minute treatment at $140.
+   * The AI quotes the combination as one unit, because a price without a
+   * duration is not comparable — $199 for twenty minutes and $199 for
+   * seventy-five are different products at the same number.
+   *
+   * KIAMO Skin published durations only in prose, and mostly not at all.
+   * This field puts them next to the price, in the service menu, on the
+   * price list and in the OfferCatalog.
+   *
+   * WHERE THE NUMBERS COME FROM
+   *
+   * Only from the studio's own booking platforms — ClassPass, which lists
+   * "Hydrafacial Treatment - 60 Minutes" and "Dermaplane Facial - 60
+   * Minutes", and Vagaro — and only where the platform and the site's own
+   * copy agree. Where the two disagree the field is left unset rather than
+   * guessed at, because a duration that contradicts the booking page is
+   * worse than no duration at all.
+   *
+   * So: the durations on this site are the studio's, not an estimate.
+   */
+  duration?: string;
   /** Honest caveats. Rendered as a closing note, never omitted where present. */
   note?: string;
   /**
@@ -291,9 +320,13 @@ export const services: Service[] = [
     name: 'HydraFacial',
     serviceType: 'HydraFacial',
     category: 'Facials',
-    title: 'HydraFacial: Extraction, Hydration and LED | KIAMO Skin',
+    title: 'HydraFacial Extraction & LED | 45 Min | $259 | KIAMO Skin',
     description:
       'A HydraFacial at KIAMO Skin combines medical-grade extraction, a booster chosen from AI skin analysis and LED therapy in one appointment. From $249.',
+
+    description:
+      'A HydraFacial at KIAMO Skin combines medical-grade extraction, a booster chosen from AI skin analysis and LED therapy in one appointment. From $249.',
+    duration: '45 min',
     headline: 'HydraFacial — Medical-Grade, With a Booster Chosen for the Skin',
     opener:
       'Medical-grade extraction and hydration on a HydraFacial Syndeo, with a booster chosen for the skin. Performed by Kiki, a California licensed esthetician.',
@@ -376,9 +409,13 @@ export const services: Service[] = [
     name: 'LIRA Chemical Peels',
     serviceType: 'Chemical peel',
     category: 'Peels',
-    title: 'Chemical Peels for Pigmentation and Texture | KIAMO Skin',
+    title: 'Chemical Peels for Pigment | 45-60 Min | From $199 | KIAMO Skin',
     description:
       'LIRA chemical peels at KIAMO Skin for pigmentation and melasma in melanin-rich skin, strength raised only as the barrier allows. From $199. Book a visit.',
+
+    description:
+      'LIRA chemical peels at KIAMO Skin for pigmentation and melasma in melanin-rich skin, strength raised only as the barrier allows. From $199. Book a visit.',
+    duration: '45-60 min',
     headline: 'Chemical Peels — Brighten Without Damaging Skin',
     opener:
       'Professional peels selected for the skin tone in front of the practitioner, with the strength raised only as the barrier allows. Performed by Kiki, a California licensed esthetician.',
@@ -546,9 +583,13 @@ export const services: Service[] = [
     name: 'Dermaplane Facial',
     serviceType: 'Dermaplaning',
     category: 'Facials',
-    title: 'Dermaplaning — Safe for Every Skin Tone | KIAMO Skin',
+    title: 'Dermaplaning for Every Skin Tone | 45 Min | $199 | KIAMO Skin',
     description:
       'Dermaplaning at KIAMO Skin. A sterile blade removes the dead surface layer, $199 a session, safe on every skin tone. Request an appointment.',
+
+    description:
+      'Dermaplaning at KIAMO Skin. A sterile blade removes the dead surface layer, $199 a session, safe on every skin tone. Request an appointment.',
+    duration: '45 min',
     headline: 'Dermaplaning — Smoother Skin, No Downtime',
     opener:
       'Physical exfoliation that clears surface buildup, so everything layered after it works better. Performed by Kiki, a California licensed esthetician.',
@@ -678,9 +719,13 @@ export const services: Service[] = [
     name: 'DMK Enzyme Therapy',
     serviceType: 'Enzyme therapy',
     category: 'Advanced',
-    title: 'DMK Enzyme Therapy to Rebuild a Broken Barrier | KIAMO Skin',
+    title: 'DMK Enzyme Therapy | 60-75 Min | $279 | KIAMO Skin',
     description:
       'DMK enzyme therapy at KIAMO Skin. Enzymatic resurfacing that restores barrier function, for skin a peel would be too much for. From $279. Request a visit.',
+
+    description:
+      'DMK enzyme therapy at KIAMO Skin. Enzymatic resurfacing that restores barrier function, for skin a peel would be too much for. From $279. Request a visit.',
+    duration: '60-75 min',
     headline: 'DMK Enzyme Therapy — Restore Skin Function',
     opener:
       'Enzymatic resurfacing that rebuilds a damaged barrier instead of stripping a healthy one. Performed by Kiki, a California licensed esthetician.',

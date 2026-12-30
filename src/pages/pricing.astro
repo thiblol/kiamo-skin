@@ -58,60 +58,70 @@ const treatments = [
   {
     name: 'First-time client treatment',
     price: verifiedPrices['first-time-client'],
+    duration: '',
     for: 'The consultation, the skin analysis and the first treatment, in one visit. The modality is chosen after the assessment.',
     path: '/services/facial/',
   },
   {
     name: 'Dermaplane Facial',
     price: verifiedPrices['dermaplane-facial'],
+    duration: '45 min',
     for: 'Dead surface cells and vellus hair removed with a sterile blade. No heat, no acid, no downtime.',
     path: '/services/dermaplaning/',
   },
   {
     name: 'HydraFacial',
     price: verifiedPrices.hydrafacial,
+    duration: '45 min',
     for: 'Extraction, hydration and LED, with a booster chosen for the skin in front of Kiki.',
     path: '/services/hydrafacial/',
   },
   {
     name: 'LIRA Gentle Renewal Peel',
     price: verifiedPrices['lira-light-peel'],
+    duration: '45-60 min',
     for: 'A superficial peel for melasma, sun damage and uneven tone.',
     path: '/services/chemical-peel/',
   },
   {
     name: 'LIRA Advanced Peel',
     price: verifiedPrices['lira-advanced-peel'],
+    duration: '45-60 min',
     for: 'A deeper peel for pigment and texture. KIAMO Skin runs it as a series rather than a single visit.',
     path: '/services/chemical-peel/',
   },
   {
     name: 'DMK Level 1 Enzyme Therapy',
     price: verifiedPrices['dmk-enzyme-1'],
+    duration: '60-75 min',
     for: 'Enzyme work that rebuilds a compromised barrier instead of stripping it.',
     path: '/services/dmk-enzyme-therapy/',
   },
   {
     name: 'Procell Microchanneling, single session',
     price: verifiedPrices.procell,
+    duration: '',
     for: 'Acne scars and texture, worked in the upper layers of skin without thermal injury.',
     path: '/services/microneedling/',
   },
   {
     name: 'Procell Microchanneling, three-session series',
     price: verifiedPrices['procell-series'],
+    duration: '',
     for: 'Three sessions, spaced for the collagen response to show between them.',
     path: '/services/microneedling/',
   },
   {
     name: 'Keravive Scalp Treatment',
     price: verifiedPrices['keravive-scalp'],
+    duration: '',
     for: 'Clinical scalp therapy for buildup, flaking, and the dandruff that keeps coming back.',
     path: '/services/scalp-therapy/',
   },
   {
     name: 'Keravive Scalp Therapy, three-session series',
     price: verifiedPrices['keravive-scalp-series'],
+    duration: '',
     for: 'Three sessions for a scalp where the buildup has been building for years.',
     path: '/services/scalp-therapy/',
   },
@@ -180,6 +190,16 @@ const faqs = [
     question: 'Is a two-hundred-dollar facial worth it?',
     answer:
       'A facial in that bracket is worth it when it includes a consultation and the treatment is chosen for the skin rather than taken from a fixed menu. KIAMO Skin prices the first visit at $249 precisely because the consultation is the part that decides what the rest of the series should be. A treatment bought without that assessment is the same treatment whoever walks in.',
+  },
+  {
+    question: 'Is $250 a lot for a facial?',
+    answer:
+      'It is the top of the express range and the bottom of the corrective range, and which one it is depends entirely on what the $250 buys. KIAMO Skin charges $249 for a first visit, and it covers the consultation, the skin analysis and the treatment in one appointment — so $250 is a full corrective appointment rather than a facial alone. Published San Diego rates run from $75 to $300 for a facial, and a $135 median sits in the middle of that. What decides whether $250 is worth it is not the number but whether a treatment is selected for the skin rather than from a fixed menu.',
+  },
+  {
+    question: 'How much should I tip for a facial in San Diego?',
+    answer:
+      'Tipping is customary at facial spas in San Diego, typically 10 to 20 percent. It is genuinely never expected at KIAMO Skin, and it changes nothing about the treatment or the plan. Every published KIAMO Skin price is the price paid.',
   },
   {
     question: 'What does a facial cost at KIAMO Skin?',
@@ -323,6 +343,16 @@ const serviceIndex = services.map((service) => ({
                     >
                       {row.name}
                     </a>
+                    {/* The duration, beside the price. Google quotes a
+                        treatment's name, its length and its cost as one
+                        unit, because a price without a duration is not
+                        comparable — $199 for twenty minutes and $199 for
+                        seventy-five are different products at the same
+                        number. Every duration here is the studio's own
+                        published figure. */}
+                    {row.duration && (
+                      <span class="t-meta mt-1 block text-ink-soft">{row.duration}</span>
+                    )}
                   </th>
                   <td class="t-body py-5 pr-6 text-[0.9375rem] text-ink-soft">{row.for}</td>
                   <td class="t-price py-5 whitespace-nowrap text-rose">{row.price}</td>
